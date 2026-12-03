@@ -1,35 +1,18 @@
 source,league,player_id,player_name,position,team,stat_type,line_score,adjusted_odds,odds_type,status,start_time,data_id,scraped_at
-PrizePicks,PGA,255029,Justin Thomas,G,,Birdies Or Better,5,False,standard,pre_game,2026-12-03T11:57:00.000-05:00,17697505,2026-12-03T16:54:39.731634+00:00
-PrizePicks,PGA,370119,Tiger Woods,G,,Birdies Or Better,4,False,standard,pre_game,2026-12-03T11:57:00.000-05:00,17697339,2026-12-03T16:54:39.731649+00:00
-PrizePicks,PGA,370119,Tiger Woods,G,,Strokes,72.5,False,standard,pre_game,2026-12-03T11:57:00.000-05:00,17628603,2026-12-03T16:54:39.731653+00:00
-PrizePicks,PGA,255029,Justin Thomas,G,,Strokes,69.5,False,standard,pre_game,2026-12-03T11:57:00.000-05:00,17697720,2026-12-03T16:54:39.731655+00:00
-PrizePicks,PGA,255029,Justin Thomas,G,,Pars,11,False,standard,pre_game,2026-12-03T11:57:00.000-05:00,17697746,2026-12-03T16:54:39.731657+00:00
-PrizePicks,PGA,370119,Tiger Woods,G,,Pars,10,False,standard,pre_game,2026-12-03T11:57:00.000-05:00,17697755,2026-12-03T16:54:39.731659+00:00
-PrizePicks,PGA,255029,Justin Thomas,G,,Birdies Or Better,4.5,True,goblin,pre_game,2026-12-03T11:57:00.000-05:00,17687168,2026-12-03T16:54:39.731660+00:00
-PrizePicks,PGA,370119,Tiger Woods,G,,Birdies Or Better,4.5,True,demon,pre_game,2026-12-03T11:57:00.000-05:00,17687176,2026-12-03T16:54:39.731662+00:00
-PrizePicks,PGA,370119,Tiger Woods,G,,Bogeys or Worse,4,False,standard,pre_game,2026-12-03T11:57:00.000-05:00,17697739,2026-12-03T16:54:39.731664+00:00
-PrizePicks,PGA,70184,Tom Kim,G,,Strokes,70,False,standard,pre_game,2026-12-03T12:08:00.000-05:00,17697729,2026-12-03T16:54:39.731666+00:00
-PrizePicks,PGA,255039,Scottie Scheffler,G,,Strokes,68,False,standard,pre_game,2026-12-03T12:08:00.000-05:00,17628604,2026-12-03T16:54:39.731668+00:00
-PrizePicks,PGA,70184,Tom Kim,G,,Pars,11,False,standard,pre_game,2026-12-03T12:08:00.000-05:00,17697756,2026-12-03T16:54:39.731670+00:00
-PrizePicks,PGA,255039,Scottie Scheffler,G,,Pars,10.5,True,standard,pre_game,2026-12-03T12:08:00.000-05:00,17687182,2026-12-03T16:54:39.731671+00:00
-PrizePicks,PGA,255039,Scottie Scheffler,G,,Birdies Or Better,5.5,True,goblin,pre_game,2026-12-03T12:08:00.000-05:00,17697144,2026-12-03T16:54:39.731673+00:00
-PrizePicks,PGA,338204,Tom Kim,G,,Birdies Or Better,4.5,True,goblin,pre_game,2026-12-03T12:08:00.000-05:00,17687162,2026-12-03T16:54:39.731675+00:00
-PrizePicks,PGA,70184,Tom Kim,G,,Bogeys or Worse,2,False,standard,pre_game,2026-12-03T12:08:00.000-05:00,17697740,2026-12-03T16:54:39.731677+00:00
-PrizePicks,PGA,255039,Scottie Scheffler,G,,Bogeys or Worse,1.5,False,standard,pre_game,2026-12-03T12:08:00.000-05:00,17697737,2026-12-03T16:54:39.731678+00:00
-PrizePicks,PGA,298362,Matt Fitzpatrick,G,,Strokes,69.5,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697722,2026-12-03T16:54:39.731680+00:00
-PrizePicks,PGA,267953,Xander Schauffele,G,,Strokes,69.5,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697730,2026-12-03T16:54:39.731682+00:00
-PrizePicks,PGA,298362,Matt Fitzpatrick,G,,Pars,11,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697748,2026-12-03T16:54:39.731683+00:00
-PrizePicks,PGA,267953,Xander Schauffele,G,,Pars,11,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697757,2026-12-03T16:54:39.731685+00:00
-PrizePicks,PGA,298362,Matt Fitzpatrick,G,,Birdies Or Better,5,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697136,2026-12-03T16:54:39.731686+00:00
-PrizePicks,PGA,298362,Matt Fitzpatrick,G,,Birdies Or Better,4.5,True,goblin,pre_game,2026-12-03T12:19:00.000-05:00,17687164,2026-12-03T16:54:39.731688+00:00
-PrizePicks,PGA,298362,Matt Fitzpatrick,G,,Bogeys or Worse,2,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697733,2026-12-03T16:54:39.731691+00:00
-PrizePicks,PGA,267953,Xander Schauffele,G,,Bogeys or Worse,2,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697741,2026-12-03T16:54:39.731692+00:00
-PrizePicks,PGA,267953,Xander Schauffele,G,,Birdies Or Better,5.5,True,demon,pre_game,2026-12-03T12:29:00.000-05:00,17687159,2026-12-03T16:54:39.731694+00:00
-PrizePicks,PGA,255019,Hideki Matsuyama,G,,Birdies Or Better,5,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17697503,2026-12-03T16:54:39.731696+00:00
-PrizePicks,PGA,255019,Hideki Matsuyama,G,,Strokes,70,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17628605,2026-12-03T16:54:39.731698+00:00
-PrizePicks,PGA,255028,Cameron Young,G,,Strokes,70,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17697717,2026-12-03T16:54:39.731699+00:00
-PrizePicks,PGA,255019,Hideki Matsuyama,G,,Pars,11,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17697743,2026-12-03T16:54:39.731701+00:00
-PrizePicks,PGA,255028,Cameron Young,G,,Pars,10.5,True,standard,pre_game,2026-12-03T12:30:00.000-05:00,17687181,2026-12-03T16:54:39.731703+00:00
-PrizePicks,PGA,255028,Cameron Young,G,,Birdies Or Better,5.5,True,demon,pre_game,2026-12-03T12:30:00.000-05:00,17687177,2026-12-03T16:54:39.731705+00:00
-PrizePicks,PGA,255019,Hideki Matsuyama,G,,Birdies Or Better,4.5,True,goblin,pre_game,2026-12-03T12:30:00.000-05:00,17687170,2026-12-03T16:54:39.731706+00:00
-PrizePicks,PGA,255028,Cameron Young,G,,Bogeys or Worse,2,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17697732,2026-12-03T16:54:39.731708+00:00
+PrizePicks,PGA,298362,Matt Fitzpatrick,G,,Strokes,69.5,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697722,2026-12-03T17:09:49.672470+00:00
+PrizePicks,PGA,267953,Xander Schauffele,G,,Strokes,69.5,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697730,2026-12-03T17:09:49.672487+00:00
+PrizePicks,PGA,298362,Matt Fitzpatrick,G,,Pars,11,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697748,2026-12-03T17:09:49.672491+00:00
+PrizePicks,PGA,267953,Xander Schauffele,G,,Pars,11,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697757,2026-12-03T17:09:49.672494+00:00
+PrizePicks,PGA,298362,Matt Fitzpatrick,G,,Birdies Or Better,5,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697136,2026-12-03T17:09:49.672497+00:00
+PrizePicks,PGA,298362,Matt Fitzpatrick,G,,Birdies Or Better,4.5,True,goblin,pre_game,2026-12-03T12:19:00.000-05:00,17687164,2026-12-03T17:09:49.672499+00:00
+PrizePicks,PGA,298362,Matt Fitzpatrick,G,,Bogeys or Worse,2,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697733,2026-12-03T17:09:49.672502+00:00
+PrizePicks,PGA,267953,Xander Schauffele,G,,Bogeys or Worse,2,False,standard,pre_game,2026-12-03T12:19:00.000-05:00,17697741,2026-12-03T17:09:49.672504+00:00
+PrizePicks,PGA,267953,Xander Schauffele,G,,Birdies Or Better,5.5,True,demon,pre_game,2026-12-03T12:29:00.000-05:00,17687159,2026-12-03T17:09:49.672506+00:00
+PrizePicks,PGA,255019,Hideki Matsuyama,G,,Birdies Or Better,5,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17697503,2026-12-03T17:09:49.672508+00:00
+PrizePicks,PGA,255019,Hideki Matsuyama,G,,Strokes,70,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17628605,2026-12-03T17:09:49.672511+00:00
+PrizePicks,PGA,255028,Cameron Young,G,,Strokes,70,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17697717,2026-12-03T17:09:49.672513+00:00
+PrizePicks,PGA,255019,Hideki Matsuyama,G,,Pars,11,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17697743,2026-12-03T17:09:49.672515+00:00
+PrizePicks,PGA,255028,Cameron Young,G,,Pars,10.5,True,standard,pre_game,2026-12-03T12:30:00.000-05:00,17687181,2026-12-03T17:09:49.672517+00:00
+PrizePicks,PGA,255028,Cameron Young,G,,Birdies Or Better,5.5,True,demon,pre_game,2026-12-03T12:30:00.000-05:00,17687177,2026-12-03T17:09:49.672519+00:00
+PrizePicks,PGA,255019,Hideki Matsuyama,G,,Birdies Or Better,4.5,True,goblin,pre_game,2026-12-03T12:30:00.000-05:00,17687170,2026-12-03T17:09:49.672521+00:00
+PrizePicks,PGA,255028,Cameron Young,G,,Bogeys or Worse,2,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17697732,2026-12-03T17:09:49.672523+00:00
