@@ -1,10 +1,21 @@
 source,league,player_id,player_name,position,team,stat_type,line_score,adjusted_odds,odds_type,status,start_time,data_id,scraped_at
-PrizePicks,PGA,267953,Xander Schauffele,G,,Birdies Or Better,5.5,True,demon,pre_game,2026-12-03T12:29:00.000-05:00,17687159,2026-12-03T17:24:47.304254+00:00
-PrizePicks,PGA,255019,Hideki Matsuyama,G,,Birdies Or Better,5,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17697503,2026-12-03T17:24:47.304272+00:00
-PrizePicks,PGA,255019,Hideki Matsuyama,G,,Strokes,70,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17628605,2026-12-03T17:24:47.304278+00:00
-PrizePicks,PGA,255028,Cameron Young,G,,Strokes,70,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17697717,2026-12-03T17:24:47.304281+00:00
-PrizePicks,PGA,255019,Hideki Matsuyama,G,,Pars,11,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17697743,2026-12-03T17:24:47.304284+00:00
-PrizePicks,PGA,255028,Cameron Young,G,,Pars,10.5,True,standard,pre_game,2026-12-03T12:30:00.000-05:00,17687181,2026-12-03T17:24:47.304287+00:00
-PrizePicks,PGA,255028,Cameron Young,G,,Birdies Or Better,5.5,True,demon,pre_game,2026-12-03T12:30:00.000-05:00,17687177,2026-12-03T17:24:47.304290+00:00
-PrizePicks,PGA,255019,Hideki Matsuyama,G,,Birdies Or Better,4.5,True,goblin,pre_game,2026-12-03T12:30:00.000-05:00,17687170,2026-12-03T17:24:47.304293+00:00
-PrizePicks,PGA,255028,Cameron Young,G,,Bogeys or Worse,2,False,standard,pre_game,2026-12-03T12:30:00.000-05:00,17697732,2026-12-03T17:24:47.304296+00:00
+PrizePicks,PGA,370119,Tiger Woods,G,,Strokes,73.5,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805129,2026-12-03T22:24:43.784937+00:00
+PrizePicks,PGA,255012,Akshay Bhatia,G,,Strokes,71,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805063,2026-12-03T22:24:43.784957+00:00
+PrizePicks,PGA,298361,Rickie Fowler,G,,Strokes,71,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805068,2026-12-03T22:24:43.784961+00:00
+PrizePicks,PGA,255033,Sepp Straka,G,,Strokes,71,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805091,2026-12-03T22:24:43.784965+00:00
+PrizePicks,PGA,255026,Keegan Bradley,G,,Strokes,70.5,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805064,2026-12-03T22:24:43.784967+00:00
+PrizePicks,PGA,255019,Hideki Matsuyama,G,,Strokes,70.5,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805075,2026-12-03T22:24:43.784970+00:00
+PrizePicks,PGA,255014,Jacob Bridgeman,G,,Strokes,70,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805065,2026-12-03T22:24:43.784972+00:00
+PrizePicks,PGA,255024,Sam Burns,G,,Strokes,70,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805066,2026-12-03T22:24:43.784975+00:00
+PrizePicks,PGA,298362,Matt Fitzpatrick,G,,Strokes,70,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805067,2026-12-03T22:24:43.784977+00:00
+PrizePicks,PGA,267948,Ryan Gerard,G,,Strokes,70,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805069,2026-12-03T22:24:43.784980+00:00
+PrizePicks,PGA,255013,Chris Gotterup,G,,Strokes,70,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805070,2026-12-03T22:24:43.784982+00:00
+PrizePicks,PGA,255032,Russell Henley,G,,Strokes,70,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805071,2026-12-03T22:24:43.784984+00:00
+PrizePicks,PGA,267944,Si Woo Kim,G,,Strokes,70,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805072,2026-12-03T22:24:43.784986+00:00
+PrizePicks,PGA,70184,Tom Kim,G,,Strokes,70,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805073,2026-12-03T22:24:43.784989+00:00
+PrizePicks,PGA,284270,Robert MacIntyre,G,,Strokes,70,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805074,2026-12-03T22:24:43.784991+00:00
+PrizePicks,PGA,255037,J.J. Spaun,G,,Strokes,70,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805079,2026-12-03T22:24:43.784993+00:00
+PrizePicks,PGA,255029,Justin Thomas,G,,Strokes,70,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805127,2026-12-03T22:24:43.784995+00:00
+PrizePicks,PGA,267953,Xander Schauffele,G,,Strokes,69.5,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805076,2026-12-03T22:24:43.784997+00:00
+PrizePicks,PGA,255028,Cameron Young,G,,Strokes,69.5,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805135,2026-12-03T22:24:43.784999+00:00
+PrizePicks,PGA,255039,Scottie Scheffler,G,,Strokes,68.5,False,standard,pre_game,2026-12-04T07:00:00.000-05:00,17805077,2026-12-03T22:24:43.785001+00:00
