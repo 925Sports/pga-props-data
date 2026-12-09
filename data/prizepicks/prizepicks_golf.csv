@@ -1,9 +1,47 @@
 source,league,player_id,player_name,position,team,stat_type,line_score,adjusted_odds,odds_type,status,start_time,data_id,scraped_at
-PrizePicks,PGA,255024,Sam Burns,G,,Strokes,69,False,standard,pre_game,2026-12-06T12:30:00.000-05:00,17857259,2026-12-06T17:24:39.130130+00:00
-PrizePicks,PGA,255039,Scottie Scheffler,G,,Strokes,67.5,False,standard,pre_game,2026-12-06T12:30:00.000-05:00,17857260,2026-12-06T17:24:39.130149+00:00
-PrizePicks,PGA,255024,Sam Burns,G,,Pars,10,False,standard,pre_game,2026-12-06T12:30:00.000-05:00,17857291,2026-12-06T17:24:39.130154+00:00
-PrizePicks,PGA,255039,Scottie Scheffler,G,,Pars,10,False,standard,pre_game,2026-12-06T12:30:00.000-05:00,17857292,2026-12-06T17:24:39.130157+00:00
-PrizePicks,PGA,255039,Scottie Scheffler,G,,Birdies Or Better,6.5,True,standard,pre_game,2026-12-06T12:30:00.000-05:00,17857241,2026-12-06T17:24:39.130159+00:00
-PrizePicks,PGA,255024,Sam Burns,G,,Birdies Or Better,5.5,False,standard,pre_game,2026-12-06T12:30:00.000-05:00,17857240,2026-12-06T17:24:39.130162+00:00
-PrizePicks,PGA,255024,Sam Burns,G,,Bogeys or Worse,2.5,False,standard,pre_game,2026-12-06T12:30:00.000-05:00,17857275,2026-12-06T17:24:39.130164+00:00
-PrizePicks,PGA,255039,Scottie Scheffler,G,,Bogeys or Worse,2,False,standard,pre_game,2026-12-06T12:30:00.000-05:00,17857276,2026-12-06T17:24:39.130167+00:00
+PrizePicks,EUROGOLF,229173,Adrien Saddier,G,,Strokes,71,False,standard,pre_game,2026-12-09T21:35:00.000-05:00,17949046,2026-12-09T11:39:52.330073+00:00
+PrizePicks,EUROGOLF,316214,Todd Clements,G,,Strokes,71,False,standard,pre_game,2026-12-09T21:35:00.000-05:00,17949059,2026-12-09T11:39:52.330092+00:00
+PrizePicks,EUROGOLF,88261,Branden Grace,G,,Strokes,70.5,False,standard,pre_game,2026-12-09T21:45:00.000-05:00,17949061,2026-12-09T11:39:52.330096+00:00
+PrizePicks,EUROGOLF,319844,Manuel Elvira,G,,Birdies Or Better,4.5,False,standard,pre_game,2026-12-09T21:45:00.000-05:00,17949085,2026-12-09T11:39:52.330100+00:00
+PrizePicks,EUROGOLF,319844,Manuel Elvira,G,,Strokes,71,False,standard,pre_game,2026-12-09T21:45:00.000-05:00,17949056,2026-12-09T11:39:52.330103+00:00
+PrizePicks,EUROGOLF,87787,Antoine Rozner,G,,Strokes,70,False,standard,pre_game,2026-12-09T22:05:00.000-05:00,17949073,2026-12-09T11:39:52.330105+00:00
+PrizePicks,EUROGOLF,87787,Antoine Rozner,G,,Birdies Or Better,4.5,False,standard,pre_game,2026-12-09T22:05:00.000-05:00,17949075,2026-12-09T11:39:52.330107+00:00
+PrizePicks,EUROGOLF,96246,Calum Hill,G,,Birdies Or Better,4.5,False,standard,pre_game,2026-12-09T22:05:00.000-05:00,17949076,2026-12-09T11:39:52.330110+00:00
+PrizePicks,EUROGOLF,92105,Dean Burmester,G,,Birdies Or Better,4.5,False,standard,pre_game,2026-12-09T22:05:00.000-05:00,17949077,2026-12-09T11:39:52.330113+00:00
+PrizePicks,EUROGOLF,92105,Dean Burmester,G,,Strokes,70.5,False,standard,pre_game,2026-12-09T22:05:00.000-05:00,17949063,2026-12-09T11:39:52.330115+00:00
+PrizePicks,EUROGOLF,96246,Calum Hill,G,,Strokes,71,False,standard,pre_game,2026-12-09T22:05:00.000-05:00,17949051,2026-12-09T11:39:52.330117+00:00
+PrizePicks,EUROGOLF,90324,Hennie du Plessis,G,,Strokes,70.5,False,standard,pre_game,2026-12-09T22:15:00.000-05:00,17949065,2026-12-09T11:39:52.330120+00:00
+PrizePicks,EUROGOLF,90324,Hennie du Plessis,G,,Birdies Or Better,4.5,False,standard,pre_game,2026-12-09T22:15:00.000-05:00,17949080,2026-12-09T11:39:52.330122+00:00
+PrizePicks,EUROGOLF,222470,Jayden Schaper,G,,Strokes,70.5,False,standard,pre_game,2026-12-09T22:15:00.000-05:00,17949066,2026-12-09T11:39:52.330125+00:00
+PrizePicks,EUROGOLF,229170,John Parry,G,,Strokes,70.5,False,standard,pre_game,2026-12-09T22:15:00.000-05:00,17949067,2026-12-09T11:39:52.330128+00:00
+PrizePicks,EUROGOLF,229170,John Parry,G,,Birdies Or Better,4.5,False,standard,pre_game,2026-12-09T22:15:00.000-05:00,17949082,2026-12-09T11:39:52.330130+00:00
+PrizePicks,EUROGOLF,87390,Eddie Pepperell,G,,Birdies Or Better,4,False,standard,pre_game,2026-12-09T22:15:00.000-05:00,17949088,2026-12-09T11:39:52.330132+00:00
+PrizePicks,EUROGOLF,87390,Eddie Pepperell,G,,Strokes,71,False,standard,pre_game,2026-12-09T22:15:00.000-05:00,17949052,2026-12-09T11:39:52.330134+00:00
+PrizePicks,EUROGOLF,125737,Laurie Canter,G,,Strokes,70.5,False,standard,pre_game,2026-12-09T22:25:00.000-05:00,17949069,2026-12-09T11:39:52.330136+00:00
+PrizePicks,EUROGOLF,125737,Laurie Canter,G,,Birdies Or Better,4.5,False,standard,pre_game,2026-12-09T22:25:00.000-05:00,17949084,2026-12-09T11:39:52.330138+00:00
+PrizePicks,EUROGOLF,243650,Martin Couvra,G,,Strokes,70.5,False,standard,pre_game,2026-12-09T22:25:00.000-05:00,17949070,2026-12-09T11:39:52.330140+00:00
+PrizePicks,EUROGOLF,235607,Ashun Wu,G,,Birdies Or Better,4,False,standard,pre_game,2026-12-09T22:25:00.000-05:00,17949087,2026-12-09T11:39:52.330143+00:00
+PrizePicks,EUROGOLF,235607,Ashun Wu,G,,Strokes,71,False,standard,pre_game,2026-12-09T22:25:00.000-05:00,17949049,2026-12-09T11:39:52.330145+00:00
+PrizePicks,EUROGOLF,296806,Nathan Kimsey,G,,Strokes,70.5,False,standard,pre_game,2026-12-09T22:35:00.000-05:00,17949071,2026-12-09T11:39:52.330147+00:00
+PrizePicks,EUROGOLF,368958,Michael La Sasso,G,,Birdies Or Better,4,False,standard,pre_game,2026-12-10T02:45:00.000-05:00,17949089,2026-12-09T11:39:52.330150+00:00
+PrizePicks,EUROGOLF,368958,Michael La Sasso,G,,Strokes,71.5,False,standard,pre_game,2026-12-10T02:45:00.000-05:00,17949045,2026-12-09T11:39:52.330152+00:00
+PrizePicks,EUROGOLF,95989,Anirban Lahiri,G,,Birdies Or Better,4,False,standard,pre_game,2026-12-10T02:55:00.000-05:00,17949086,2026-12-09T11:39:52.330154+00:00
+PrizePicks,EUROGOLF,95989,Anirban Lahiri,G,,Strokes,71,False,standard,pre_game,2026-12-10T02:55:00.000-05:00,17949048,2026-12-09T11:39:52.330156+00:00
+PrizePicks,EUROGOLF,87394,Romain Langasque,G,,Strokes,71,False,standard,pre_game,2026-12-10T02:55:00.000-05:00,17949058,2026-12-09T11:39:52.330159+00:00
+PrizePicks,EUROGOLF,336799,Scott Jamieson,G,,Strokes,71.5,False,standard,pre_game,2026-12-10T02:55:00.000-05:00,17949044,2026-12-09T11:39:52.330161+00:00
+PrizePicks,EUROGOLF,95941,Bubba Watson,G,,Strokes,71,False,standard,pre_game,2026-12-10T03:05:00.000-05:00,17949050,2026-12-09T11:39:52.330164+00:00
+PrizePicks,EUROGOLF,317180,Oihan Guillamoundeguy,G,,Strokes,71,False,standard,pre_game,2026-12-10T03:15:00.000-05:00,17949057,2026-12-09T11:39:52.330166+00:00
+PrizePicks,EUROGOLF,214507,Angel Hidalgo,G,,Strokes,70.5,False,standard,pre_game,2026-12-10T03:25:00.000-05:00,17949060,2026-12-09T11:39:52.330168+00:00
+PrizePicks,EUROGOLF,222366,Casey Jarvis,G,,Strokes,70.5,False,standard,pre_game,2026-12-10T03:25:00.000-05:00,17949062,2026-12-09T11:39:52.330171+00:00
+PrizePicks,EUROGOLF,215425,Tom Vaillant,G,,Strokes,70.5,False,standard,pre_game,2026-12-10T03:25:00.000-05:00,17949072,2026-12-09T11:39:52.330173+00:00
+PrizePicks,EUROGOLF,297533,Freddy Schott,G,,Birdies Or Better,4.5,False,standard,pre_game,2026-12-10T03:35:00.000-05:00,17949078,2026-12-09T11:39:52.330175+00:00
+PrizePicks,EUROGOLF,229240,Gregorio De Leo,G,,Strokes,70.5,False,standard,pre_game,2026-12-10T03:35:00.000-05:00,17949064,2026-12-09T11:39:52.330177+00:00
+PrizePicks,EUROGOLF,229240,Gregorio De Leo,G,,Birdies Or Better,4.5,False,standard,pre_game,2026-12-10T03:35:00.000-05:00,17949079,2026-12-09T11:39:52.330180+00:00
+PrizePicks,EUROGOLF,260919,Joakim Lagergren,G,,Birdies Or Better,4.5,False,standard,pre_game,2026-12-10T03:35:00.000-05:00,17949081,2026-12-09T11:39:52.330182+00:00
+PrizePicks,EUROGOLF,216451,Julien Guerrier,G,,Strokes,70.5,False,standard,pre_game,2026-12-10T03:35:00.000-05:00,17949068,2026-12-09T11:39:52.330185+00:00
+PrizePicks,EUROGOLF,216451,Julien Guerrier,G,,Birdies Or Better,4.5,False,standard,pre_game,2026-12-10T03:35:00.000-05:00,17949083,2026-12-09T11:39:52.330187+00:00
+PrizePicks,EUROGOLF,297533,Freddy Schott,G,,Strokes,71,False,standard,pre_game,2026-12-10T03:35:00.000-05:00,17949053,2026-12-09T11:39:52.330189+00:00
+PrizePicks,EUROGOLF,260919,Joakim Lagergren,G,,Strokes,71,False,standard,pre_game,2026-12-10T03:35:00.000-05:00,17949055,2026-12-09T11:39:52.330191+00:00
+PrizePicks,EUROGOLF,217460,Alejandro Del Rey,G,,Birdies Or Better,4.5,False,standard,pre_game,2026-12-10T03:45:00.000-05:00,17949074,2026-12-09T11:39:52.330193+00:00
+PrizePicks,EUROGOLF,217460,Alejandro Del Rey,G,,Strokes,71,False,standard,pre_game,2026-12-10T03:45:00.000-05:00,17949047,2026-12-09T11:39:52.330195+00:00
+PrizePicks,EUROGOLF,144349,Guido Migliozzi,G,,Strokes,71,False,standard,pre_game,2026-12-10T03:45:00.000-05:00,17949054,2026-12-09T11:39:52.330198+00:00
