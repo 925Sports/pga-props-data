@@ -1,0 +1,43 @@
+{
+  "sources": {
+    "kalshi": {
+      "status": "ok",
+      "checked_at": "2026-12-25T04:38:42Z",
+      "rows_fetched": 52,
+      "last_success_at": "2026-12-25T04:38:42Z",
+      "last_error_at": null,
+      "files": [
+        "data/kalshi/kxpgatour.csv",
+        "data/kalshi/all_kalshi.csv"
+      ],
+      "notes": []
+    },
+    "prizepicks": {
+      "status": "off_season_empty",
+      "checked_at": "2026-12-25T04:35:29Z",
+      "rows_fetched": 0,
+      "last_success_at": null,
+      "last_error_at": null,
+      "files": [
+        "data/prizepicks/prizepicks_golf.csv"
+      ],
+      "notes": [
+        "empty slates: PGA, LPGA, LIVGOLF, EUROGOLF"
+      ]
+    },
+    "underdog": {
+      "status": "off_season_empty",
+      "checked_at": "2026-12-25T04:39:48Z",
+      "rows_fetched": 0,
+      "last_success_at": null,
+      "last_error_at": null,
+      "files": [
+        "data/underdog/underdog_lines.csv"
+      ],
+      "notes": [
+        "Underdog responded normally with 8931 lines across all sports but 0 golf lines"
+      ]
+    }
+  },
+  "updated_at": "2026-12-25T04:39:48Z"
+}
