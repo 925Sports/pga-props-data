@@ -4,6 +4,16 @@ on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/update-props.yml"
+
+# Every run commits to main; run them one at a time so they can't race.
+concurrency:
+  group: pga-props-data-main
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -13,31 +23,34 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install requests
+        run: pip install requests pytest
+
+      - name: Unit tests
+        run: python -m pytest -q
 
       - name: Fetch all sources
-        run: |
-          python scripts/fetch_all.py
+        run: python scripts/fetch_all.py
 
       - name: Commit & push
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          
-          # Make sure data folders exist
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           mkdir -p data/kalshi data/prizepicks data/underdog
-          
-          git add data/ || true
-          
+          git add data/
+
           if git diff --staged --quiet; then
             echo "No changes to commit"
-          else
-            git commit -m "Update props data $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
+            exit 0
           fi
+          git commit -m "Update props data $(date -u +'%Y-%m-%d %H:%M UTC')"
+          bash scripts/safe_push.sh data
