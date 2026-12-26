@@ -1,0 +1,201 @@
+{
+  "generated_at": "2026-12-25T04:39:48Z",
+  "note": "status: ok = latest fetch returned rows; off_season_empty = source answered but has no golf props, saved snapshot kept; error = latest fetch failed or saved rows are unusable. last_non_empty_update = scraped_at stored in the file, null when saved rows are blank.",
+  "sources": {
+    "kalshi": {
+      "status": "ok",
+      "checked_at": "2026-12-25T04:38:42Z",
+      "last_success_at": "2026-12-25T04:38:42Z",
+      "rows_fetched": 52,
+      "notes": []
+    },
+    "prizepicks": {
+      "status": "off_season_empty",
+      "checked_at": "2026-12-25T04:35:29Z",
+      "last_success_at": null,
+      "rows_fetched": 0,
+      "notes": [
+        "empty slates: PGA, LPGA, LIVGOLF, EUROGOLF"
+      ]
+    },
+    "underdog": {
+      "status": "off_season_empty",
+      "checked_at": "2026-12-25T04:39:48Z",
+      "last_success_at": null,
+      "rows_fetched": 0,
+      "notes": [
+        "Underdog responded normally with 8931 lines across all sports but 0 golf lines"
+      ]
+    }
+  },
+  "files": {
+    "data/kalshi/all_kalshi.csv": {
+      "source": "kalshi",
+      "status": "ok",
+      "rows": 52,
+      "last_non_empty_update": "2026-12-25T04:38:31Z",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-25T04:38:42Z",
+      "source_last_success_at": "2026-12-25T04:38:42Z",
+      "rows_fetched_last_run": 52,
+      "notes": []
+    },
+    "data/kalshi/kxpgah2h.csv": {
+      "source": "kalshi",
+      "status": "stale",
+      "rows": 12,
+      "last_non_empty_update": "2026-12-06T21:24:32.704039+00:00",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-25T04:38:42Z",
+      "source_last_success_at": "2026-12-25T04:38:42Z",
+      "rows_fetched_last_run": 52,
+      "notes": [
+        "no open markets for this series on the latest fetch; saved snapshot kept"
+      ]
+    },
+    "data/kalshi/kxpgamakecut.csv": {
+      "source": "kalshi",
+      "status": "stale",
+      "rows": 145,
+      "last_non_empty_update": "2026-11-20T13:53:57.492719+00:00",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-25T04:38:42Z",
+      "source_last_success_at": "2026-12-25T04:38:42Z",
+      "rows_fetched_last_run": 52,
+      "notes": [
+        "no open markets for this series on the latest fetch; saved snapshot kept"
+      ]
+    },
+    "data/kalshi/kxpgar1lead.csv": {
+      "source": "kalshi",
+      "status": "stale",
+      "rows": 16,
+      "last_non_empty_update": "2026-12-11T21:09:33.426484+00:00",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-25T04:38:42Z",
+      "source_last_success_at": "2026-12-25T04:38:42Z",
+      "rows_fetched_last_run": 52,
+      "notes": [
+        "no open markets for this series on the latest fetch; saved snapshot kept"
+      ]
+    },
+    "data/kalshi/kxpgar2lead.csv": {
+      "source": "kalshi",
+      "status": "stale",
+      "rows": 16,
+      "last_non_empty_update": "2026-12-12T22:39:31.927393+00:00",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-25T04:38:42Z",
+      "source_last_success_at": "2026-12-25T04:38:42Z",
+      "rows_fetched_last_run": 52,
+      "notes": [
+        "no open markets for this series on the latest fetch; saved snapshot kept"
+      ]
+    },
+    "data/kalshi/kxpgar3lead.csv": {
+      "source": "kalshi",
+      "status": "stale",
+      "rows": 160,
+      "last_non_empty_update": "2026-12-12T22:39:32.118979+00:00",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-25T04:38:42Z",
+      "source_last_success_at": "2026-12-25T04:38:42Z",
+      "rows_fetched_last_run": 52,
+      "notes": [
+        "no open markets for this series on the latest fetch; saved snapshot kept"
+      ]
+    },
+    "data/kalshi/kxpgaroundscore.csv": {
+      "source": "kalshi",
+      "status": "stale",
+      "rows": 4,
+      "last_non_empty_update": "2026-12-06T21:24:32.012350+00:00",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-25T04:38:42Z",
+      "source_last_success_at": "2026-12-25T04:38:42Z",
+      "rows_fetched_last_run": 52,
+      "notes": [
+        "no open markets for this series on the latest fetch; saved snapshot kept"
+      ]
+    },
+    "data/kalshi/kxpgatop10.csv": {
+      "source": "kalshi",
+      "status": "stale",
+      "rows": 19,
+      "last_non_empty_update": "2026-12-06T21:39:33.780436+00:00",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-25T04:38:42Z",
+      "source_last_success_at": "2026-12-25T04:38:42Z",
+      "rows_fetched_last_run": 52,
+      "notes": [
+        "no open markets for this series on the latest fetch; saved snapshot kept"
+      ]
+    },
+    "data/kalshi/kxpgatop20.csv": {
+      "source": "kalshi",
+      "status": "stale",
+      "rows": 66,
+      "last_non_empty_update": "2026-11-23T20:09:35.827946+00:00",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-25T04:38:42Z",
+      "source_last_success_at": "2026-12-25T04:38:42Z",
+      "rows_fetched_last_run": 52,
+      "notes": [
+        "no open markets for this series on the latest fetch; saved snapshot kept"
+      ]
+    },
+    "data/kalshi/kxpgatop5.csv": {
+      "source": "kalshi",
+      "status": "stale",
+      "rows": 16,
+      "last_non_empty_update": "2026-12-13T20:39:42.254124+00:00",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-25T04:38:42Z",
+      "source_last_success_at": "2026-12-25T04:38:42Z",
+      "rows_fetched_last_run": 52,
+      "notes": [
+        "no open markets for this series on the latest fetch; saved snapshot kept"
+      ]
+    },
+    "data/kalshi/kxpgatour.csv": {
+      "source": "kalshi",
+      "status": "ok",
+      "rows": 52,
+      "last_non_empty_update": "2026-12-25T04:38:31Z",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-25T04:38:42Z",
+      "source_last_success_at": "2026-12-25T04:38:42Z",
+      "rows_fetched_last_run": 52,
+      "notes": []
+    },
+    "data/prizepicks/prizepicks_golf.csv": {
+      "source": "prizepicks",
+      "status": "off_season_empty",
+      "rows": 2,
+      "last_non_empty_update": "2026-12-20T16:09:32.873378+00:00",
+      "source_status": "off_season_empty",
+      "source_checked_at": "2026-12-25T04:35:29Z",
+      "source_last_success_at": null,
+      "rows_fetched_last_run": 0,
+      "notes": [
+        "latest fetch: source has no golf props right now (off-season); kept saved snapshot",
+        "empty slates: PGA, LPGA, LIVGOLF, EUROGOLF"
+      ]
+    },
+    "data/underdog/underdog_lines.csv": {
+      "source": "underdog",
+      "status": "error",
+      "rows": 227,
+      "last_non_empty_update": null,
+      "source_status": "off_season_empty",
+      "source_checked_at": "2026-12-25T04:39:48Z",
+      "source_last_success_at": null,
+      "rows_fetched_last_run": 0,
+      "notes": [
+        "column 'player_id' is blank in every saved row; saved data is not usable",
+        "latest fetch: source has no golf props right now (off-season); kept saved snapshot",
+        "Underdog responded normally with 8931 lines across all sports but 0 golf lines"
+      ]
+    }
+  }
+}

@@ -1,14 +1,28 @@
 #!/usr/bin/env python3
-"""Fetch PrizePicks golf props with better debugging."""
+"""Fetch PrizePicks golf projections.
 
-import os
-import requests
-import csv
-from datetime import datetime, timezone
+Golf league IDs (verified against https://partner-api.prizepicks.com/leagues):
+  1 PGA, 256 LPGA, 228 LIVGOLF, 131 EUROGOLF.
+
+An HTTP 200 with an empty "data" list is a normal off-season slate, not an error.
+Empty slates and failed requests never overwrite the last saved CSV, and never
+stamp a new scraped_at onto stale rows.
+"""
+from __future__ import annotations
+
+import argparse
+import sys
 from pathlib import Path
 
-OUTPUT_DIR = Path(__file__).resolve().parent.parent / "data" / "prizepicks"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from props_common import (  # noqa: E402
+    rel_path,
+    DATA, FetchError, HttpClient, STATUS_ERROR, STATUS_OFF_SEASON, STATUS_OK,
+    commit_rows, record_status, utc_now_iso,
+)
+
+URL = "https://partner-api.prizepicks.com/projections"
+OUTPUT = DATA / "prizepicks" / "prizepicks_golf.csv"
 
 GOLF_LEAGUES = [
     {"id": 1, "name": "PGA"},
@@ -17,103 +31,114 @@ GOLF_LEAGUES = [
     {"id": 131, "name": "EUROGOLF"},
 ]
 
-def fetch_league(league):
-    url = f"https://partner-api.prizepicks.com/projections?league_id={league['id']}&single_stat=true"
-    
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Accept": "application/json",
-        "Accept-Language": "en-US,en;q=0.9",
-        "Referer": "https://app.prizepicks.com/",
-        "Origin": "https://app.prizepicks.com"
-    }
+HEADERS = {
+    "Referer": "https://app.prizepicks.com/",
+    "Origin": "https://app.prizepicks.com",
+}
 
-    try:
-        r = requests.get(url, headers=headers, timeout=30)
-        print(f"  {league['name']} → Status: {r.status_code}")
-        
-        if r.status_code != 200:
-            print(f"  Response text: {r.text[:300]}")
-            return None
-            
-        data = r.json()
-        
-        # Debug: show top-level keys
-        print(f"  Keys in response: {list(data.keys()) if isinstance(data, dict) else type(data)}")
-        
-        return data
-        
-    except Exception as e:
-        print(f"  {league['name']} error: {e}")
-        return None
+FIELDS = [
+    "source", "league", "player_id", "player_name", "position", "team", "stat_type",
+    "line_score", "adjusted_odds", "odds_type", "status", "start_time", "data_id", "scraped_at",
+]
+REQUIRED = ["player_name", "stat_type", "line_score"]
 
 
-def main():
+def parse_league(data, league_name: str, scraped_at: str) -> list[dict]:
+    if not isinstance(data, dict) or not isinstance(data.get("data"), list):
+        raise ValueError(f"{league_name}: unexpected PrizePicks payload (no 'data' list)")
+    included = data.get("included") or []
+    player_map, team_map = {}, {}
+    for item in included:
+        if not isinstance(item, dict):
+            continue
+        if item.get("type") == "new_player":
+            player_map[str(item.get("id"))] = item.get("attributes") or {}
+        elif item.get("type") == "team":
+            team_map[str(item.get("id"))] = item.get("attributes") or {}
+
+    rows = []
+    for proj in data["data"]:
+        attrs = proj.get("attributes") or {}
+        rels = proj.get("relationships") or {}
+        player_id = (((rels.get("new_player") or {}).get("data")) or {}).get("id")
+        player = player_map.get(str(player_id), {})
+        team = team_map.get(str(player.get("team_id")), {})
+        rows.append({
+            "source": "PrizePicks",
+            "league": league_name,
+            "player_id": player_id or "",
+            "player_name": player.get("name") or attrs.get("name") or attrs.get("description") or "",
+            "position": player.get("position") or "",
+            "team": team.get("abbreviation") or team.get("team_name") or player.get("team_name") or player.get("team") or "",
+            "stat_type": attrs.get("stat_type") or "",
+            "line_score": attrs.get("line_score") if attrs.get("line_score") is not None else "",
+            "adjusted_odds": attrs.get("adjusted_odds") if attrs.get("adjusted_odds") is not None else "",
+            "odds_type": attrs.get("odds_type") or "",
+            "status": attrs.get("status") or "",
+            "start_time": attrs.get("start_time") or "",
+            "data_id": proj.get("id") or "",
+            "scraped_at": scraped_at,
+        })
+    return rows
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args(argv)
     print("Fetching PrizePicks...")
-    all_rows = []
+    client = HttpClient(headers=HEADERS, min_interval=1.5, max_retries=4, backoff_base=3.0)
+    scraped_at = utc_now_iso()
+    rel = rel_path(OUTPUT)
 
+    all_rows: list[dict] = []
+    errors: list[str] = []
+    empty: list[str] = []
+    ok: list[str] = []
     for league in GOLF_LEAGUES:
-        print(f"\n{league['name']}:")
-        data = fetch_league(league)
-        
-        if not data:
+        try:
+            data = client.get_json(URL, params={"league_id": league["id"], "per_page": 1000, "single_stat": "true"})
+            rows = parse_league(data, league["name"], scraped_at)
+        except (FetchError, ValueError) as exc:
+            errors.append(f"{league['name']}: {exc}")
+            print(f"  {league['name']}: ERROR {str(exc)[:160]}")
             continue
-            
-        if "data" not in data:
-            print(f"  → No 'data' key found")
-            continue
+        if rows:
+            ok.append(f"{league['name']}={len(rows)}")
+            all_rows.extend(rows)
+        else:
+            empty.append(league["name"])
+        print(f"  {league['name']}: {len(rows)} projections")
 
-        projections = data.get("data", [])
-        included = data.get("included", [])
-        
-        print(f"  → Found {len(projections)} projections")
-
-        player_map = {}
-        team_map = {}
-
-        for item in included:
-            if item.get("type") == "new_player":
-                player_map[item["id"]] = item.get("attributes", {})
-            elif item.get("type") == "team":
-                team_map[item["id"]] = item.get("attributes", {})
-
-        for proj in projections:
-            attrs = proj.get("attributes", {})
-            rels = proj.get("relationships", {})
-
-            player_id = rels.get("new_player", {}).get("data", {}).get("id")
-            player = player_map.get(player_id, {})
-            team_id = player.get("team_id")
-            team = team_map.get(team_id, {})
-
-            row = {
-                "source": "PrizePicks",
-                "league": league["name"],
-                "player_id": player_id,
-                "player_name": player.get("name"),
-                "position": player.get("position"),
-                "team": team.get("abbreviation") or team.get("team_name"),
-                "stat_type": attrs.get("stat_type"),
-                "line_score": attrs.get("line_score"),
-                "adjusted_odds": attrs.get("adjusted_odds"),
-                "odds_type": attrs.get("odds_type"),
-                "status": attrs.get("status"),
-                "start_time": attrs.get("start_time"),
-                "data_id": proj.get("id"),
-                "scraped_at": datetime.now(timezone.utc).isoformat(),
-            }
-            all_rows.append(row)
+    notes = []
+    if ok:
+        notes.append("leagues with props: " + ", ".join(ok))
+    if empty:
+        notes.append("empty slates: " + ", ".join(empty))
+    notes.extend(errors)
 
     if all_rows:
-        path = OUTPUT_DIR / "prizepicks_golf.csv"
-        with open(path, "w", newline="", encoding="utf-8") as f:
-            writer = csv.DictWriter(f, fieldnames=list(all_rows[0].keys()))
-            writer.writeheader()
-            writer.writerows(all_rows)
-        print(f"\nPrizePicks done. Wrote {len(all_rows):,} rows → {path}")
+        _, note = commit_rows(OUTPUT, all_rows, FIELDS, REQUIRED, args.dry_run)
+        print(f"  PrizePicks: {note}")
+        notes.append(note)
+        if note.startswith("refused"):
+            status = STATUS_ERROR
+        elif errors:
+            # Partial: wrote what we got, but flag that some leagues failed.
+            status = STATUS_ERROR
+        else:
+            status = STATUS_OK
+        record_status("prizepicks", status, len(all_rows), notes, [rel], args.dry_run)
+        return 0
+
+    if errors:
+        print(f"  PrizePicks error: no rows and {len(errors)} league request(s) failed; keeping existing {OUTPUT.name}")
+        record_status("prizepicks", STATUS_ERROR, 0, notes, [rel], args.dry_run)
     else:
-        print("\nPrizePicks: no data returned")
+        print(f"  PrizePicks: off-season, 0 golf projections on every league; keeping existing {OUTPUT.name}")
+        record_status("prizepicks", STATUS_OFF_SEASON, 0, notes, [rel], args.dry_run)
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
