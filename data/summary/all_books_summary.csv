@@ -1,224 +1,217 @@
 source,book,market_type,event_name,market,player_name,opponent,selection,line,odds_american,price_prob,source_updated_at,scraped_at,source_file
 PrizePicks,PrizePicks,player_prop,PGA,Strokes,David Duval + Brady Duval,,Over/Under,61.5,,,2026-12-20T16:09:32.873361+00:00,2026-12-20T16:09:32.873361+00:00,data/prizepicks/prizepicks_golf.csv
 PrizePicks,PrizePicks,player_prop,PGA,Strokes,Retief Goosen + Leo Goosen,,Over/Under,62,,,2026-12-20T16:09:32.873378+00:00,2026-12-20T16:09:32.873378+00:00,data/prizepicks/prizepicks_golf.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Jordan Spieth wins,,,0.0105,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Xander Schauffele wins,,,0.0345,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Wyndham Clark wins,,,0.0160,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Viktor Hovland wins,,,0.0185,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Tiger Woods wins,,,0.0170,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Tom Kim wins,,,0.0095,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Tommy Fleetwood wins,,,0.0215,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Scottie Scheffler wins,,,0.1750,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Shane Lowry wins,,,0.0090,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Si Woo Kim wins,,,0.0115,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Sungjae Im wins,,,0.0055,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Sam Burns wins,,,0.0245,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Rory McIlroy wins,,,0.0910,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Robert MacIntyre wins,,,0.0115,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Russell Henley wins,,,0.0125,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Ryan Gerard wins,,,0.0085,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Rickie Fowler wins,,,0.0040,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Patrick Reed wins,,,0.0185,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Patrick Cantlay wins,,,0.0125,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Min Woo Lee wins,,,0.0110,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Matt Wallace wins,,,0.0015,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Michael Thorbjornsen wins,,,0.0085,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Maverick McNealy wins,,,0.0075,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Matt Fitzpatrick wins,,,0.0295,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Michael Brennan wins,,,0.0135,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Lucas Herbert wins,,,0.0035,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Ludvig Aberg wins,,,0.0295,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Kristoffer Reitan wins,,,0.0045,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Keith Mitchell wins,,,0.0035,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Kurt Kitayama wins,,,0.0055,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Keegan Bradley wins,,,0.0040,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Justin Thomas wins,,,0.0130,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: J.J. Spaun wins,,,0.0090,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Justin Rose wins,,,0.0225,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Jon Rahm wins,,,0.0455,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Joaquin Niemann wins,,,0.0195,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Jackson Koivun wins,,,0.0195,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Jake Knapp wins,,,0.0080,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Jacob Bridgeman wins,,,0.0110,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Hideki Matsuyama wins,,,0.0195,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Cameron Young wins,,,0.0490,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Collin Morikawa wins,,,0.0245,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Chris Gotterup wins,,,0.0170,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Ben Griffin wins,,,0.0060,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Bryson DeChambeau wins,,,0.0250,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Bud Cauley wins,,,0.0030,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Alex Smalley wins,,,0.0030,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Adam Scott wins,,,0.0080,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Aaron Rai wins,,,0.0060,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Alex Noren wins,,,0.0030,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Alex Fitzpatrick wins,,,0.0045,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Akshay Bhatia wins,,,0.0075,2026-12-27T17:32:42Z,2026-12-27T17:32:42Z,data/kalshi/all_kalshi.csv
-Polymarket,Polymarket,prediction_market,Will LIV Golf announce shutdown in 2026?,Will LIV Golf announce shutdown in 2026?,,,Yes,,,0.9610,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,Will Tiger Woods play in a PGA Tournament in 2026?,Will Tiger Woods play in a PGA Tournament in 2026?,,,Yes,,,0.0005,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Ryder Cup Winner,Will Team USA win the 2027 Ryder Cup?,USA,,USA (Yes),,,0.405,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Ryder Cup Winner,Will Team Europe win the 2027 Ryder Cup?,Europe,,Europe (Yes),,,0.575,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Ryder Cup Winner,Will the 2027 Ryder Cup end in a tie?,Tie,,Tie (Yes),,,0.0735,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,Scottie Scheffler 2027 PGA TOUR Wins,Will Scottie Scheffler record 0 or 1 official PGA TOUR wins in 2027?,,,0-1 (Yes),,,0.165,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,Scottie Scheffler 2027 PGA TOUR Wins,Will Scottie Scheffler record 2 or 3 official PGA TOUR wins in 2027?,,,2-3 (Yes),,,0.32,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,Scottie Scheffler 2027 PGA TOUR Wins,Will Scottie Scheffler record 4 or 5 official PGA TOUR wins in 2027?,,,4-5 (Yes),,,0.3,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,Scottie Scheffler 2027 PGA TOUR Wins,Will Scottie Scheffler record 6 or 7 official PGA TOUR wins in 2027?,,,6-7 (Yes),,,0.185,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,Scottie Scheffler 2027 PGA TOUR Wins,Will Scottie Scheffler record 8 or more official PGA TOUR wins in 2027?,,,8+ (Yes),,,0.14,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Scottie Scheffler win the 2027 PGA TOUR Player of the Year award?,Scottie Scheffler,,Scottie Scheffler (Yes),,,0.475,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Rory McIlroy win the 2027 PGA TOUR Player of the Year award?,Rory McIlroy,,Rory McIlroy (Yes),,,0.475,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Matt Fitzpatrick win the 2027 PGA TOUR Player of the Year award?,Matt Fitzpatrick,,Matt Fitzpatrick (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Cameron Young win the 2027 PGA TOUR Player of the Year award?,Cameron Young,,Cameron Young (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Wyndham Clark win the 2027 PGA TOUR Player of the Year award?,Wyndham Clark,,Wyndham Clark (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Chris Gotterup win the 2027 PGA TOUR Player of the Year award?,Chris Gotterup,,Chris Gotterup (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Tommy Fleetwood win the 2027 PGA TOUR Player of the Year award?,Tommy Fleetwood,,Tommy Fleetwood (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Russell Henley win the 2027 PGA TOUR Player of the Year award?,Russell Henley,,Russell Henley (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Xander Schauffele win the 2027 PGA TOUR Player of the Year award?,Xander Schauffele,,Xander Schauffele (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Sam Burns win the 2027 PGA TOUR Player of the Year award?,Sam Burns,,Sam Burns (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Collin Morikawa win the 2027 PGA TOUR Player of the Year award?,Collin Morikawa,,Collin Morikawa (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will J.J. Spaun win the 2027 PGA TOUR Player of the Year award?,J.J. Spaun,,J.J. Spaun (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Viktor Hovland win the 2027 PGA TOUR Player of the Year award?,Viktor Hovland,,Viktor Hovland (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Si Woo Kim win the 2027 PGA TOUR Player of the Year award?,Si Woo Kim,,Si Woo Kim (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Jon Rahm win the 2027 PGA TOUR Player of the Year award?,Jon Rahm,,Jon Rahm (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Jacob Bridgeman win the 2027 PGA TOUR Player of the Year award?,Jacob Bridgeman,,Jacob Bridgeman (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Aaron Rai win the 2027 PGA TOUR Player of the Year award?,Aaron Rai,,Aaron Rai (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Michael Brennan win the 2027 PGA TOUR Player of the Year award?,Michael Brennan,,Michael Brennan (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Robert MacIntyre win the 2027 PGA TOUR Player of the Year award?,Robert MacIntyre,,Robert MacIntyre (Yes),,,0.495,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Jackson Koivun win the 2027 PGA TOUR Player of the Year award?,Jackson Koivun,,Jackson Koivun (Yes),,,0.25,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Scottie Scheffler be the world No. 1 golfer at the end of 2027?,Scottie Scheffler,,Scottie Scheffler (Yes),,,0.77,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Rory McIlroy be the world No. 1 golfer at the end of 2027?,Rory McIlroy,,Rory McIlroy (Yes),,,0.105,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Matt Fitzpatrick be the world No. 1 golfer at the end of 2027?,Matt Fitzpatrick,,Matt Fitzpatrick (Yes),,,0.085,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Cameron Young be the world No. 1 golfer at the end of 2027?,Cameron Young,,Cameron Young (Yes),,,0.09,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Wyndham Clark be the world No. 1 golfer at the end of 2027?,Wyndham Clark,,Wyndham Clark (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Chris Gotterup be the world No. 1 golfer at the end of 2027?,Chris Gotterup,,Chris Gotterup (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Tommy Fleetwood be the world No. 1 golfer at the end of 2027?,Tommy Fleetwood,,Tommy Fleetwood (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Russell Henley be the world No. 1 golfer at the end of 2027?,Russell Henley,,Russell Henley (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Xander Schauffele be the world No. 1 golfer at the end of 2027?,Xander Schauffele,,Xander Schauffele (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Sam Burns be the world No. 1 golfer at the end of 2027?,Sam Burns,,Sam Burns (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Collin Morikawa be the world No. 1 golfer at the end of 2027?,Collin Morikawa,,Collin Morikawa (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will J.J. Spaun be the world No. 1 golfer at the end of 2027?,J.J. Spaun,,J.J. Spaun (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Viktor Hovland be the world No. 1 golfer at the end of 2027?,Viktor Hovland,,Viktor Hovland (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Si Woo Kim be the world No. 1 golfer at the end of 2027?,Si Woo Kim,,Si Woo Kim (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Jon Rahm be the world No. 1 golfer at the end of 2027?,Jon Rahm,,Jon Rahm (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Jacob Bridgeman be the world No. 1 golfer at the end of 2027?,Jacob Bridgeman,,Jacob Bridgeman (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Aaron Rai be the world No. 1 golfer at the end of 2027?,Aaron Rai,,Aaron Rai (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Michael Brennan be the world No. 1 golfer at the end of 2027?,Michael Brennan,,Michael Brennan (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Robert MacIntyre be the world No. 1 golfer at the end of 2027?,Robert MacIntyre,,Robert MacIntyre (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Jackson Koivun be the world No. 1 golfer at the end of 2027?,Jackson Koivun,,Jackson Koivun (Yes),,,0.08,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Tommy Fleetwood be the first player to win his first major in 2027?,Tommy Fleetwood,,Tommy Fleetwood (Yes),,,0.115,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Ludvig Aberg be the first player to win his first major in 2027?,Ludvig Aberg,,Ludvig Aberg (Yes),,,0.12,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Cameron Young be the first player to win his first major in 2027?,Cameron Young,,Cameron Young (Yes),,,0.12,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Chris Gotterup be the first player to win his first major in 2027?,Chris Gotterup,,Chris Gotterup (Yes),,,0.1,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Russell Henley be the first player to win his first major in 2027?,Russell Henley,,Russell Henley (Yes),,,0.1,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Sam Burns be the first player to win his first major in 2027?,Sam Burns,,Sam Burns (Yes),,,0.1,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Viktor Hovland be the first player to win his first major in 2027?,Viktor Hovland,,Viktor Hovland (Yes),,,0.1150,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Si Woo Kim be the first player to win his first major in 2027?,Si Woo Kim,,Si Woo Kim (Yes),,,0.095,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Jacob Bridgeman be the first player to win his first major in 2027?,Jacob Bridgeman,,Jacob Bridgeman (Yes),,,0.095,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Michael Brennan be the first player to win his first major in 2027?,Michael Brennan,,Michael Brennan (Yes),,,0.09,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Robert MacIntyre be the first player to win his first major in 2027?,Robert MacIntyre,,Robert MacIntyre (Yes),,,0.095,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Patrick Cantlay be the first player to win his first major in 2027?,Patrick Cantlay,,Patrick Cantlay (Yes),,,0.1,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Tyrrell Hatton be the first player to win his first major in 2027?,Tyrrell Hatton,,Tyrrell Hatton (Yes),,,0.095,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Ryan Gerard be the first player to win his first major in 2027?,Ryan Gerard,,Ryan Gerard (Yes),,,0.09,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Jackson Koivun be the first player to win his first major in 2027?,Jackson Koivun,,Jackson Koivun (Yes),,,0.09,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will no player win his first major in 2027?,None,,None (Yes),,,0.15,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,Will Jordan Spieth complete the career Grand Slam in 2027?,Will Jordan Spieth complete the career Grand Slam in 2027?,,,Yes,,,0.095,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,TGL: Jupiter Links Golf Club vs. Los Angeles Golf Club,TGL: Jupiter Links Golf Club vs. Los Angeles Golf Club,Jupiter Links Golf Club,,Jupiter Links Golf Club,,,0.475,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,TGL: Jupiter Links Golf Club vs. Los Angeles Golf Club,TGL: Jupiter Links Golf Club vs. Los Angeles Golf Club,Los Angeles Golf Club,,Los Angeles Golf Club,,,0.525,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,TGL: Boston Common Golf vs. Motor City Golf Club,TGL: Boston Common Golf vs. Motor City Golf Club,Boston Common Golf,,Boston Common Golf,,,0.5,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-Polymarket,Polymarket,prediction_market,TGL: Boston Common Golf vs. Motor City Golf Club,TGL: Boston Common Golf vs. Motor City Golf Club,Motor City Golf Club,,Motor City Golf Club,,,0.5,2026-12-27T17:34:09Z,2026-12-27T17:34:09Z,data/polymarket/polymarket_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Scottie Scheffler,,Scottie Scheffler,,+380,0.2083,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Rory McIlroy,,Rory McIlroy,,+750,0.1176,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Jon Rahm,,Jon Rahm,,+1300,0.0714,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Ludvig Aberg,,Ludvig Aberg,,+1800,0.0526,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Cameron Young,,Cameron Young,,+1900,0.0500,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Tommy Fleetwood,,Tommy Fleetwood,,+2000,0.0476,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Bryson DeChambeau,,Bryson DeChambeau,,+2000,0.0476,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Matt Fitzpatrick,,Matt Fitzpatrick,,+2000,0.0476,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Xander Schauffele,,Xander Schauffele,,+2200,0.0435,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Collin Morikawa,,Collin Morikawa,,+2200,0.0435,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Sam Burns,,Sam Burns,,+3000,0.0323,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Wyndham Clark,,Wyndham Clark,,+3000,0.0323,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Tyrrell Hatton,,Tyrrell Hatton,,+3300,0.0294,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Hideki Matsuyama,,Hideki Matsuyama,,+3500,0.0278,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Patrick Reed,,Patrick Reed,,+3500,0.0278,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Justin Rose,,Justin Rose,,+3500,0.0278,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Brooks Koepka,,Brooks Koepka,,+3500,0.0278,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Viktor Hovland,,Viktor Hovland,,+3500,0.0278,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Jordan Spieth,,Jordan Spieth,,+4000,0.0244,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Chris Gotterup,,Chris Gotterup,,+4000,0.0244,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Justin Thomas,,Justin Thomas,,+4000,0.0244,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Jackson Koivun,,Jackson Koivun,,+4000,0.0244,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Min Woo Lee,,Min Woo Lee,,+4500,0.0217,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Robert MacIntyre,,Robert MacIntyre,,+4500,0.0217,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Shane Lowry,,Shane Lowry,,+4500,0.0217,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Russell Henley,,Russell Henley,,+4500,0.0217,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Joaquin Niemann,,Joaquin Niemann,,+5000,0.0196,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Jason Day,,Jason Day,,+5000,0.0196,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Akshay Bhatia,,Akshay Bhatia,,+5000,0.0196,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Adam Scott,,Adam Scott,,+6000,0.0164,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Si Woo Kim,,Si Woo Kim,,+6000,0.0164,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Jake Knapp,,Jake Knapp,,+6000,0.0164,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Patrick Cantlay,,Patrick Cantlay,,+6000,0.0164,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Michael Brennan,,Michael Brennan,,+7000,0.0141,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Corey Conners,,Corey Conners,,+7000,0.0141,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Jacob Bridgeman,,Jacob Bridgeman,,+7000,0.0141,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Nicolai Hojgaard,,Nicolai Hojgaard,,+8000,0.0123,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Tiger Woods,,Tiger Woods,,+8000,0.0123,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,J.J. Spaun,,J.J. Spaun,,+8000,0.0123,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Maverick McNealy,,Maverick McNealy,,+8000,0.0123,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Sepp Straka,,Sepp Straka,,+8000,0.0123,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Ben Griffin,,Ben Griffin,,+8000,0.0123,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Kurt Kitayama,,Kurt Kitayama,,+10000,0.0099,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Harris English,,Harris English,,+10000,0.0099,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Sungjae Im,,Sungjae Im,,+10000,0.0099,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Daniel Berger,,Daniel Berger,,+10000,0.0099,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Max Homa,,Max Homa,,+10000,0.0099,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Marco Penge,,Marco Penge,,+10000,0.0099,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Rasmus Hojgaard,,Rasmus Hojgaard,,+12500,0.0079,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Casey Jarvis,,Casey Jarvis,,+12500,0.0079,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Cameron Smith,,Cameron Smith,,+12500,0.0079,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Gary Woodland,,Gary Woodland,,+12500,0.0079,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Ryan Gerard,,Ryan Gerard,,+12500,0.0079,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Keegan Bradley,,Keegan Bradley,,+12500,0.0079,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Haotong Li,,Haotong Li,,+15000,0.0066,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Harry Hall,,Harry Hall,,+15000,0.0066,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Alex Noren,,Alex Noren,,+15000,0.0066,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Tony Finau,,Tony Finau,,+15000,0.0066,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Ryan Fox,,Ryan Fox,,+15000,0.0066,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Aaron Rai,,Aaron Rai,,+15000,0.0066,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Nick Taylor,,Nick Taylor,,+17500,0.0057,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Sam Stevens,,Sam Stevens,,+17500,0.0057,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Will Zalatoris,,Will Zalatoris,,+20000,0.0050,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Sergio Garcia,,Sergio Garcia,,+20000,0.0050,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Michael Kim,,Michael Kim,,+20000,0.0050,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Carlos Ortiz,,Carlos Ortiz,,+20000,0.0050,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Dustin Johnson,,Dustin Johnson,,+20000,0.0050,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Max Greyserman,,Max Greyserman,,+20000,0.0050,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Kristoffer Reitan,,Kristoffer Reitan,,+20000,0.0050,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Brian Harman,,Brian Harman,,+20000,0.0050,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Andrew Novak,,Andrew Novak,,+25000,0.0040,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Tom McKibbin,,Tom McKibbin,,+25000,0.0040,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Aldrich Potgieter,,Aldrich Potgieter,,+25000,0.0040,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Matt McCarty,,Matt McCarty,,+25000,0.0040,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Nico Echavarria,,Nico Echavarria,,+25000,0.0040,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Phil Mickelson,,Phil Mickelson,,+30000,0.0033,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Rasmus Neergaard-Petersen,,Rasmus Neergaard-Petersen,,+30000,0.0033,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,John Keefer,,John Keefer,,+30000,0.0033,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Sami Valimaki,,Sami Valimaki,,+30000,0.0033,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Bubba Watson,,Bubba Watson,,+40000,0.0025,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Danny Willett,,Danny Willett,,+50000,0.0020,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Zach Johnson,,Zach Johnson,,+50000,0.0020,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Charl Schwartzel,,Charl Schwartzel,,+50000,0.0020,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Mike Weir,,Mike Weir,,+100000,0.0010,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Vijay Singh,,Vijay Singh,,+100000,0.0010,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Jose Maria Olazabal,,Jose Maria Olazabal,,+100000,0.0010,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Angel Cabrera,,Angel Cabrera,,+100000,0.0010,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,The Masters 2027,Winner,Fred Couples,,Fred Couples,,+100000,0.0010,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,TGL 2027,Winner,Boston Common Golf,,Boston Common Golf,,+410,0.1961,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,TGL 2027,Winner,Atlanta Drive GC,,Atlanta Drive GC,,+460,0.1786,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,TGL 2027,Winner,New York Golf Club,,New York Golf Club,,+460,0.1786,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,TGL 2027,Winner,The Bay Golf Club,,The Bay Golf Club,,+460,0.1786,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,TGL 2027,Winner,Los Angeles Golf Club,,Los Angeles Golf Club,,+500,0.1667,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,TGL 2027,Winner,Motor City Golf Club,,Motor City Golf Club,,+540,0.1562,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
-FanDuel,FanDuel,outright,TGL 2027,Winner,Jupiter Links GC,,Jupiter Links GC,,+610,0.1408,2026-12-27T16:26:13Z,2026-12-27T16:26:13Z,data/fanduel/fanduel_golf.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Jordan Spieth wins,,,0.0105,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Xander Schauffele wins,,,0.0345,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Wyndham Clark wins,,,0.0160,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Viktor Hovland wins,,,0.0185,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Tiger Woods wins,,,0.0170,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Tom Kim wins,,,0.0095,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Tommy Fleetwood wins,,,0.0215,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Scottie Scheffler wins,,,0.1750,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Shane Lowry wins,,,0.0090,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Si Woo Kim wins,,,0.0115,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Sungjae Im wins,,,0.0055,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Sam Burns wins,,,0.0245,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Rory McIlroy wins,,,0.0905,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Robert MacIntyre wins,,,0.0115,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Russell Henley wins,,,0.0125,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Ryan Gerard wins,,,0.0085,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Rickie Fowler wins,,,0.0040,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Patrick Reed wins,,,0.0185,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Patrick Cantlay wins,,,0.0125,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Min Woo Lee wins,,,0.0110,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Matt Wallace wins,,,0.0015,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Michael Thorbjornsen wins,,,0.0085,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Maverick McNealy wins,,,0.0075,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Matt Fitzpatrick wins,,,0.0295,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Michael Brennan wins,,,0.0135,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Lucas Herbert wins,,,0.0035,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Ludvig Aberg wins,,,0.0295,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Kristoffer Reitan wins,,,0.0045,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Keith Mitchell wins,,,0.0035,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Kurt Kitayama wins,,,0.0055,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Keegan Bradley wins,,,0.0040,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Justin Thomas wins,,,0.0130,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: J.J. Spaun wins,,,0.0090,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Justin Rose wins,,,0.0230,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Jon Rahm wins,,,0.0455,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Joaquin Niemann wins,,,0.0195,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Jackson Koivun wins,,,0.0195,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Jake Knapp wins,,,0.0080,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Jacob Bridgeman wins,,,0.0110,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Hideki Matsuyama wins,,,0.0195,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Cameron Young wins,,,0.0495,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Collin Morikawa wins,,,0.0240,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Chris Gotterup wins,,,0.0170,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Ben Griffin wins,,,0.0060,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Bryson DeChambeau wins,,,0.0245,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Bud Cauley wins,,,0.0030,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Alex Smalley wins,,,0.0030,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Adam Scott wins,,,0.0080,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Aaron Rai wins,,,0.0060,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Alex Noren wins,,,0.0030,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Alex Fitzpatrick wins,,,0.0045,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Kalshi,Kalshi,prediction_market,KXPGATOUR-MAST27,KXPGATOUR,,,Masters Tournament: Akshay Bhatia wins,,,0.0075,2026-12-27T18:39:34Z,2026-12-27T18:39:34Z,data/kalshi/all_kalshi.csv
+Polymarket,Polymarket,prediction_market,Will LIV Golf announce shutdown in 2026?,Will LIV Golf announce shutdown in 2026?,,,Yes,,,0.9610,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,Will Tiger Woods play in a PGA Tournament in 2026?,Will Tiger Woods play in a PGA Tournament in 2026?,,,Yes,,,0.0005,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Ryder Cup Winner,Will Team USA win the 2027 Ryder Cup?,USA,,USA (Yes),,,0.405,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Ryder Cup Winner,Will Team Europe win the 2027 Ryder Cup?,Europe,,Europe (Yes),,,0.575,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Ryder Cup Winner,Will the 2027 Ryder Cup end in a tie?,Tie,,Tie (Yes),,,0.0735,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,Scottie Scheffler 2027 PGA TOUR Wins,Will Scottie Scheffler record 0 or 1 official PGA TOUR wins in 2027?,,,0-1 (Yes),,,0.165,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,Scottie Scheffler 2027 PGA TOUR Wins,Will Scottie Scheffler record 2 or 3 official PGA TOUR wins in 2027?,,,2-3 (Yes),,,0.32,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,Scottie Scheffler 2027 PGA TOUR Wins,Will Scottie Scheffler record 4 or 5 official PGA TOUR wins in 2027?,,,4-5 (Yes),,,0.3,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,Scottie Scheffler 2027 PGA TOUR Wins,Will Scottie Scheffler record 6 or 7 official PGA TOUR wins in 2027?,,,6-7 (Yes),,,0.185,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,Scottie Scheffler 2027 PGA TOUR Wins,Will Scottie Scheffler record 8 or more official PGA TOUR wins in 2027?,,,8+ (Yes),,,0.14,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Scottie Scheffler win the 2027 PGA TOUR Player of the Year award?,Scottie Scheffler,,Scottie Scheffler (Yes),,,0.475,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Rory McIlroy win the 2027 PGA TOUR Player of the Year award?,Rory McIlroy,,Rory McIlroy (Yes),,,0.475,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Matt Fitzpatrick win the 2027 PGA TOUR Player of the Year award?,Matt Fitzpatrick,,Matt Fitzpatrick (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Cameron Young win the 2027 PGA TOUR Player of the Year award?,Cameron Young,,Cameron Young (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Wyndham Clark win the 2027 PGA TOUR Player of the Year award?,Wyndham Clark,,Wyndham Clark (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Chris Gotterup win the 2027 PGA TOUR Player of the Year award?,Chris Gotterup,,Chris Gotterup (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Tommy Fleetwood win the 2027 PGA TOUR Player of the Year award?,Tommy Fleetwood,,Tommy Fleetwood (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Russell Henley win the 2027 PGA TOUR Player of the Year award?,Russell Henley,,Russell Henley (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Xander Schauffele win the 2027 PGA TOUR Player of the Year award?,Xander Schauffele,,Xander Schauffele (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Sam Burns win the 2027 PGA TOUR Player of the Year award?,Sam Burns,,Sam Burns (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Collin Morikawa win the 2027 PGA TOUR Player of the Year award?,Collin Morikawa,,Collin Morikawa (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will J.J. Spaun win the 2027 PGA TOUR Player of the Year award?,J.J. Spaun,,J.J. Spaun (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Viktor Hovland win the 2027 PGA TOUR Player of the Year award?,Viktor Hovland,,Viktor Hovland (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Si Woo Kim win the 2027 PGA TOUR Player of the Year award?,Si Woo Kim,,Si Woo Kim (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Jon Rahm win the 2027 PGA TOUR Player of the Year award?,Jon Rahm,,Jon Rahm (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Jacob Bridgeman win the 2027 PGA TOUR Player of the Year award?,Jacob Bridgeman,,Jacob Bridgeman (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Aaron Rai win the 2027 PGA TOUR Player of the Year award?,Aaron Rai,,Aaron Rai (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Michael Brennan win the 2027 PGA TOUR Player of the Year award?,Michael Brennan,,Michael Brennan (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Robert MacIntyre win the 2027 PGA TOUR Player of the Year award?,Robert MacIntyre,,Robert MacIntyre (Yes),,,0.495,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 PGA TOUR Player of the Year,Will Jackson Koivun win the 2027 PGA TOUR Player of the Year award?,Jackson Koivun,,Jackson Koivun (Yes),,,0.25,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Scottie Scheffler be the world No. 1 golfer at the end of 2027?,Scottie Scheffler,,Scottie Scheffler (Yes),,,0.77,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Rory McIlroy be the world No. 1 golfer at the end of 2027?,Rory McIlroy,,Rory McIlroy (Yes),,,0.105,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Matt Fitzpatrick be the world No. 1 golfer at the end of 2027?,Matt Fitzpatrick,,Matt Fitzpatrick (Yes),,,0.085,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Cameron Young be the world No. 1 golfer at the end of 2027?,Cameron Young,,Cameron Young (Yes),,,0.09,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Wyndham Clark be the world No. 1 golfer at the end of 2027?,Wyndham Clark,,Wyndham Clark (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Chris Gotterup be the world No. 1 golfer at the end of 2027?,Chris Gotterup,,Chris Gotterup (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Tommy Fleetwood be the world No. 1 golfer at the end of 2027?,Tommy Fleetwood,,Tommy Fleetwood (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Russell Henley be the world No. 1 golfer at the end of 2027?,Russell Henley,,Russell Henley (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Xander Schauffele be the world No. 1 golfer at the end of 2027?,Xander Schauffele,,Xander Schauffele (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Sam Burns be the world No. 1 golfer at the end of 2027?,Sam Burns,,Sam Burns (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Collin Morikawa be the world No. 1 golfer at the end of 2027?,Collin Morikawa,,Collin Morikawa (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will J.J. Spaun be the world No. 1 golfer at the end of 2027?,J.J. Spaun,,J.J. Spaun (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Viktor Hovland be the world No. 1 golfer at the end of 2027?,Viktor Hovland,,Viktor Hovland (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Si Woo Kim be the world No. 1 golfer at the end of 2027?,Si Woo Kim,,Si Woo Kim (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Jon Rahm be the world No. 1 golfer at the end of 2027?,Jon Rahm,,Jon Rahm (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Jacob Bridgeman be the world No. 1 golfer at the end of 2027?,Jacob Bridgeman,,Jacob Bridgeman (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Aaron Rai be the world No. 1 golfer at the end of 2027?,Aaron Rai,,Aaron Rai (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Michael Brennan be the world No. 1 golfer at the end of 2027?,Michael Brennan,,Michael Brennan (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Robert MacIntyre be the world No. 1 golfer at the end of 2027?,Robert MacIntyre,,Robert MacIntyre (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,2027 Year-End World No. 1 Golfer,Will Jackson Koivun be the world No. 1 golfer at the end of 2027?,Jackson Koivun,,Jackson Koivun (Yes),,,0.08,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Tommy Fleetwood be the first player to win his first major in 2027?,Tommy Fleetwood,,Tommy Fleetwood (Yes),,,0.115,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Ludvig Aberg be the first player to win his first major in 2027?,Ludvig Aberg,,Ludvig Aberg (Yes),,,0.12,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Cameron Young be the first player to win his first major in 2027?,Cameron Young,,Cameron Young (Yes),,,0.12,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Chris Gotterup be the first player to win his first major in 2027?,Chris Gotterup,,Chris Gotterup (Yes),,,0.1,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Russell Henley be the first player to win his first major in 2027?,Russell Henley,,Russell Henley (Yes),,,0.1,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Sam Burns be the first player to win his first major in 2027?,Sam Burns,,Sam Burns (Yes),,,0.1,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Viktor Hovland be the first player to win his first major in 2027?,Viktor Hovland,,Viktor Hovland (Yes),,,0.1150,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Si Woo Kim be the first player to win his first major in 2027?,Si Woo Kim,,Si Woo Kim (Yes),,,0.095,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Jacob Bridgeman be the first player to win his first major in 2027?,Jacob Bridgeman,,Jacob Bridgeman (Yes),,,0.095,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Michael Brennan be the first player to win his first major in 2027?,Michael Brennan,,Michael Brennan (Yes),,,0.09,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Robert MacIntyre be the first player to win his first major in 2027?,Robert MacIntyre,,Robert MacIntyre (Yes),,,0.095,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Patrick Cantlay be the first player to win his first major in 2027?,Patrick Cantlay,,Patrick Cantlay (Yes),,,0.1,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Tyrrell Hatton be the first player to win his first major in 2027?,Tyrrell Hatton,,Tyrrell Hatton (Yes),,,0.095,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Ryan Gerard be the first player to win his first major in 2027?,Ryan Gerard,,Ryan Gerard (Yes),,,0.09,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will Jackson Koivun be the first player to win his first major in 2027?,Jackson Koivun,,Jackson Koivun (Yes),,,0.09,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,First Player to Win Their First Major in 2027,Will no player win his first major in 2027?,None,,None (Yes),,,0.15,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,Will Jordan Spieth complete the career Grand Slam in 2027?,Will Jordan Spieth complete the career Grand Slam in 2027?,,,Yes,,,0.095,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,TGL: Jupiter Links Golf Club vs. Los Angeles Golf Club,TGL: Jupiter Links Golf Club vs. Los Angeles Golf Club,Jupiter Links Golf Club,,Jupiter Links Golf Club,,,0.4500,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,TGL: Jupiter Links Golf Club vs. Los Angeles Golf Club,TGL: Jupiter Links Golf Club vs. Los Angeles Golf Club,Los Angeles Golf Club,,Los Angeles Golf Club,,,0.5500,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,TGL: Boston Common Golf vs. Motor City Golf Club,TGL: Boston Common Golf vs. Motor City Golf Club,Boston Common Golf,,Boston Common Golf,,,0.5,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+Polymarket,Polymarket,prediction_market,TGL: Boston Common Golf vs. Motor City Golf Club,TGL: Boston Common Golf vs. Motor City Golf Club,Motor City Golf Club,,Motor City Golf Club,,,0.5,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/polymarket/polymarket_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Scottie Scheffler,,Scottie Scheffler,,+380,0.2083,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Rory McIlroy,,Rory McIlroy,,+750,0.1176,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Jon Rahm,,Jon Rahm,,+1300,0.0714,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Ludvig Aberg,,Ludvig Aberg,,+1800,0.0526,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Cameron Young,,Cameron Young,,+1900,0.0500,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Tommy Fleetwood,,Tommy Fleetwood,,+2000,0.0476,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Bryson DeChambeau,,Bryson DeChambeau,,+2000,0.0476,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Matt Fitzpatrick,,Matt Fitzpatrick,,+2000,0.0476,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Xander Schauffele,,Xander Schauffele,,+2200,0.0435,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Collin Morikawa,,Collin Morikawa,,+2200,0.0435,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Sam Burns,,Sam Burns,,+3000,0.0323,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Wyndham Clark,,Wyndham Clark,,+3000,0.0323,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Tyrrell Hatton,,Tyrrell Hatton,,+3300,0.0294,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Hideki Matsuyama,,Hideki Matsuyama,,+3500,0.0278,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Patrick Reed,,Patrick Reed,,+3500,0.0278,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Justin Rose,,Justin Rose,,+3500,0.0278,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Brooks Koepka,,Brooks Koepka,,+3500,0.0278,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Viktor Hovland,,Viktor Hovland,,+3500,0.0278,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Jordan Spieth,,Jordan Spieth,,+4000,0.0244,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Chris Gotterup,,Chris Gotterup,,+4000,0.0244,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Justin Thomas,,Justin Thomas,,+4000,0.0244,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Jackson Koivun,,Jackson Koivun,,+4000,0.0244,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Min Woo Lee,,Min Woo Lee,,+4500,0.0217,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Robert MacIntyre,,Robert MacIntyre,,+4500,0.0217,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Shane Lowry,,Shane Lowry,,+4500,0.0217,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Russell Henley,,Russell Henley,,+4500,0.0217,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Joaquin Niemann,,Joaquin Niemann,,+5000,0.0196,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Jason Day,,Jason Day,,+5000,0.0196,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Akshay Bhatia,,Akshay Bhatia,,+5000,0.0196,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Adam Scott,,Adam Scott,,+6000,0.0164,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Si Woo Kim,,Si Woo Kim,,+6000,0.0164,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Jake Knapp,,Jake Knapp,,+6000,0.0164,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Patrick Cantlay,,Patrick Cantlay,,+6000,0.0164,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Michael Brennan,,Michael Brennan,,+7000,0.0141,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Corey Conners,,Corey Conners,,+7000,0.0141,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Jacob Bridgeman,,Jacob Bridgeman,,+7000,0.0141,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Nicolai Hojgaard,,Nicolai Hojgaard,,+8000,0.0123,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Tiger Woods,,Tiger Woods,,+8000,0.0123,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,J.J. Spaun,,J.J. Spaun,,+8000,0.0123,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Maverick McNealy,,Maverick McNealy,,+8000,0.0123,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Sepp Straka,,Sepp Straka,,+8000,0.0123,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Ben Griffin,,Ben Griffin,,+8000,0.0123,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Kurt Kitayama,,Kurt Kitayama,,+10000,0.0099,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Harris English,,Harris English,,+10000,0.0099,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Sungjae Im,,Sungjae Im,,+10000,0.0099,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Daniel Berger,,Daniel Berger,,+10000,0.0099,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Max Homa,,Max Homa,,+10000,0.0099,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Marco Penge,,Marco Penge,,+10000,0.0099,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Rasmus Hojgaard,,Rasmus Hojgaard,,+12500,0.0079,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Casey Jarvis,,Casey Jarvis,,+12500,0.0079,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Cameron Smith,,Cameron Smith,,+12500,0.0079,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Gary Woodland,,Gary Woodland,,+12500,0.0079,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Ryan Gerard,,Ryan Gerard,,+12500,0.0079,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Keegan Bradley,,Keegan Bradley,,+12500,0.0079,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Haotong Li,,Haotong Li,,+15000,0.0066,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Harry Hall,,Harry Hall,,+15000,0.0066,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Alex Noren,,Alex Noren,,+15000,0.0066,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Tony Finau,,Tony Finau,,+15000,0.0066,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Ryan Fox,,Ryan Fox,,+15000,0.0066,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Aaron Rai,,Aaron Rai,,+15000,0.0066,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Nick Taylor,,Nick Taylor,,+17500,0.0057,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Sam Stevens,,Sam Stevens,,+17500,0.0057,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Will Zalatoris,,Will Zalatoris,,+20000,0.0050,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Sergio Garcia,,Sergio Garcia,,+20000,0.0050,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Michael Kim,,Michael Kim,,+20000,0.0050,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Carlos Ortiz,,Carlos Ortiz,,+20000,0.0050,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Dustin Johnson,,Dustin Johnson,,+20000,0.0050,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Max Greyserman,,Max Greyserman,,+20000,0.0050,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Kristoffer Reitan,,Kristoffer Reitan,,+20000,0.0050,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Brian Harman,,Brian Harman,,+20000,0.0050,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Andrew Novak,,Andrew Novak,,+25000,0.0040,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Tom McKibbin,,Tom McKibbin,,+25000,0.0040,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Aldrich Potgieter,,Aldrich Potgieter,,+25000,0.0040,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Matt McCarty,,Matt McCarty,,+25000,0.0040,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Nico Echavarria,,Nico Echavarria,,+25000,0.0040,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Phil Mickelson,,Phil Mickelson,,+30000,0.0033,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Rasmus Neergaard-Petersen,,Rasmus Neergaard-Petersen,,+30000,0.0033,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,John Keefer,,John Keefer,,+30000,0.0033,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Sami Valimaki,,Sami Valimaki,,+30000,0.0033,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Bubba Watson,,Bubba Watson,,+40000,0.0025,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Danny Willett,,Danny Willett,,+50000,0.0020,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Zach Johnson,,Zach Johnson,,+50000,0.0020,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Charl Schwartzel,,Charl Schwartzel,,+50000,0.0020,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Mike Weir,,Mike Weir,,+100000,0.0010,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Vijay Singh,,Vijay Singh,,+100000,0.0010,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Jose Maria Olazabal,,Jose Maria Olazabal,,+100000,0.0010,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Angel Cabrera,,Angel Cabrera,,+100000,0.0010,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
+FanDuel,FanDuel,outright,The Masters 2027,Winner,Fred Couples,,Fred Couples,,+100000,0.0010,2026-12-27T18:40:51Z,2026-12-27T18:40:51Z,data/fanduel/fanduel_golf.csv
 Data Golf,Bet365,outright,Hero World Challenge,win,Scottie Scheffler,,Scottie Scheffler,,+138,0.4202,2026-12-06 13:33:57 UTC,2026-12-27T17:34:10Z,data/sportsbooks/dg_outrights_books.csv
 Data Golf,BetMGM,outright,Hero World Challenge,win,Scottie Scheffler,,Scottie Scheffler,,+130,0.4348,2026-12-06 13:33:57 UTC,2026-12-27T17:34:10Z,data/sportsbooks/dg_outrights_books.csv
 Data Golf,BetOnline,outright,Hero World Challenge,win,Scottie Scheffler,,Scottie Scheffler,,+145,0.4082,2026-12-06 13:33:57 UTC,2026-12-27T17:34:10Z,data/sportsbooks/dg_outrights_books.csv
