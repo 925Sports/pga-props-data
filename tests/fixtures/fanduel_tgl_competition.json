@@ -1,0 +1,245 @@
+{
+ "attachments": {
+  "competitions": {
+   "12849810": {
+    "name": "TGL 2027",
+    "competitionId": 12849810,
+    "eventId": 36412547
+   }
+  },
+  "events": {
+   "36412547": {
+    "eventId": 36412547,
+    "name": "TGL 2027",
+    "eventTypeId": 3,
+    "competitionId": 12849810,
+    "countryCode": "US",
+    "openDate": "2026-12-07T16:42:35.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   }
+  },
+  "markets": {
+   "734.201525649": {
+    "marketId": "734.201525649",
+    "eventTypeId": 3,
+    "competitionId": 12849810,
+    "eventId": 36412547,
+    "marketName": "Winner",
+    "marketTime": "2026-12-27T18:00:00.000Z",
+    "marketType": "OUTRIGHT_BETTING",
+    "bspMarket": false,
+    "sgmMarket": false,
+    "inPlay": false,
+    "numberOfRunners": 7,
+    "numberOfActiveRunners": 7,
+    "numberOfWinners": 1,
+    "sortPriority": -9999,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "COMPETITION"
+    ],
+    "runners": [
+     {
+      "selectionId": 78967113,
+      "handicap": 0,
+      "runnerName": "Boston Common Golf",
+      "sortPriority": 1,
+      "result": {},
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/tgl/boston_common.png",
+      "nameAbbr": "Boston Common GC",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 410,
+        "americanOddsInt": 410
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 5.1
+        },
+        "fractionalOdds": {
+         "numerator": 41,
+         "denominator": 10
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 78550509,
+      "handicap": 0,
+      "runnerName": "Atlanta Drive GC",
+      "sortPriority": 2,
+      "result": {},
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/tgl/atlanta_drive.png",
+      "nameAbbr": "Atlanta Drive GC",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 460,
+        "americanOddsInt": 460
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 5.6
+        },
+        "fractionalOdds": {
+         "numerator": 46,
+         "denominator": 10
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 92979612,
+      "handicap": 0,
+      "runnerName": "New York Golf Club",
+      "sortPriority": 3,
+      "result": {},
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/tgl/new_york.png",
+      "nameAbbr": "New York GC",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 460,
+        "americanOddsInt": 460
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 5.6
+        },
+        "fractionalOdds": {
+         "numerator": 46,
+         "denominator": 10
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 92979614,
+      "handicap": 0,
+      "runnerName": "The Bay Golf Club",
+      "sortPriority": 4,
+      "result": {},
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/tgl/the_bay.png",
+      "nameAbbr": "The Bay GC",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 460,
+        "americanOddsInt": 460
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 5.6
+        },
+        "fractionalOdds": {
+         "numerator": 46,
+         "denominator": 10
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 92979613,
+      "handicap": 0,
+      "runnerName": "Los Angeles Golf Club",
+      "sortPriority": 5,
+      "result": {},
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/tgl/los_angeles.png",
+      "nameAbbr": "Los Angeles GC",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 500,
+        "americanOddsInt": 500
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 6
+        },
+        "fractionalOdds": {
+         "numerator": 50,
+         "denominator": 10
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 105951278,
+      "handicap": 0,
+      "runnerName": "Motor City Golf Club",
+      "sortPriority": 6,
+      "result": {},
+      "runnerStatus": "ACTIVE",
+      "logo": "https://cdn.sanity.io/images/pbwem9y5/sportsbook_prod/0e25bc9d904466bc08a63e464ccfcde87d8a4e99-230x230.avif",
+      "nameAbbr": "Motor City GC",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 540,
+        "americanOddsInt": 540
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 6.4
+        },
+        "fractionalOdds": {
+         "numerator": 54,
+         "denominator": 10
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 78550510,
+      "handicap": 0,
+      "runnerName": "Jupiter Links GC",
+      "sortPriority": 7,
+      "result": {},
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/tgl/jupiter_links.png",
+      "nameAbbr": "Jupiter Links GC",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 610,
+        "americanOddsInt": 610
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 7.1
+        },
+        "fractionalOdds": {
+         "numerator": 61,
+         "denominator": 10
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": false,
+    "associatedMarkets": [
+     {
+      "eventId": 36412547,
+      "eventTypeId": 3,
+      "externalMarketId": "42.631912288"
+     }
+    ],
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   }
+  }
+ }
+}

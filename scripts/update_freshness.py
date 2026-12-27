@@ -31,13 +31,25 @@ SOURCES = {
     "kalshi": "kalshi",
     "prizepicks": "prizepicks",
     "underdog": "underdog",
+    "polymarket": "polymarket",
+    "fanduel": "fanduel",
+    "sportsbooks": "sportsbooks",
+    "sleeper": "sleeper",
 }
+
+# data/summary/all_books_summary.csv is rebuilt from the saved source CSVs.
+DERIVED_DIRS = {"summary"}
 
 # Columns that must be populated for the saved rows to count as real data.
 CONTENT_COLUMNS = {
     "underdog": ["player_id", "stat_type", "line"],
     "prizepicks": ["player_name", "stat_type", "line_score"],
     "kalshi": ["ticker", "title"],
+    "polymarket": ["market_id", "question"],
+    "fanduel": ["runner_name", "american_odds"],
+    "sportsbooks": ["book"],
+    "sleeper": ["player_name", "stat_type", "line"],
+    "summary": ["source", "book"],
 }
 
 
@@ -91,6 +103,23 @@ def build(status_path: Path = STATUS_PATH) -> dict:
             status = "ok"
 
         sstat = src.get("status")
+        if source in DERIVED_DIRS:
+            # Derived file: ok when it has rows; report which inputs are not ok.
+            not_ok = sorted(s for s, v in run_status.items() if v.get("status") != "ok")
+            if not_ok:
+                notes.append("built from saved snapshots; sources not ok on latest run: " + ", ".join(not_ok))
+            files[rel] = {
+                "source": source,
+                "status": status,
+                "rows": len(rows),
+                "last_non_empty_update": newest_scraped_at(rows) if rows else None,
+                "source_status": None,
+                "source_checked_at": None,
+                "source_last_success_at": None,
+                "rows_fetched_last_run": None,
+                "notes": notes,
+            }
+            continue
         if sstat == "off_season_empty":
             notes.append("latest fetch: source has no golf props right now (off-season); kept saved snapshot")
             if status == "ok":

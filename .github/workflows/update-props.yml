@@ -45,7 +45,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          mkdir -p data/kalshi data/prizepicks data/underdog
+          mkdir -p data/kalshi data/prizepicks data/underdog data/polymarket data/fanduel data/sportsbooks data/sleeper data/summary
           git add data/
 
           if git diff --staged --quiet; then

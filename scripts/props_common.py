@@ -126,6 +126,13 @@ class HttpClient:
         return delay
 
     def get_json(self, url: str, params: dict | None = None):
+        return self._get(url, params, expect_json=True)
+
+    def get_text(self, url: str, params: dict | None = None) -> str:
+        """Same retry/backoff policy as get_json, but returns the body as text (e.g. CSV feeds)."""
+        return self._get(url, params, expect_json=False)
+
+    def _get(self, url: str, params: dict | None, expect_json: bool):
         last_err = "unknown error"
         last_code: int | None = None
         for attempt in range(self.max_retries + 1):
@@ -140,6 +147,8 @@ class HttpClient:
             else:
                 last_code = resp.status_code
                 if resp.status_code == 200:
+                    if not expect_json:
+                        return resp.text
                     try:
                         return resp.json()
                     except ValueError:

@@ -12,8 +12,13 @@ import traceback
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_summary  # noqa: E402
+import fetch_fanduel  # noqa: E402
 import fetch_kalshi  # noqa: E402
+import fetch_polymarket  # noqa: E402
 import fetch_prizepicks  # noqa: E402
+import fetch_sleeper  # noqa: E402
+import fetch_sportsbooks  # noqa: E402
 import fetch_underdog  # noqa: E402
 import update_freshness  # noqa: E402
 
@@ -26,7 +31,17 @@ def main(argv=None) -> int:
 
     print("=== Starting full props pull ===\n")
     crashed = []
-    for name, fn in (("kalshi", fetch_kalshi.main), ("prizepicks", fetch_prizepicks.main), ("underdog", fetch_underdog.main)):
+    fetchers = (
+        ("kalshi", fetch_kalshi.main),
+        ("prizepicks", fetch_prizepicks.main),
+        ("underdog", fetch_underdog.main),
+        ("polymarket", fetch_polymarket.main),
+        ("fanduel", fetch_fanduel.main),
+        ("sportsbooks", fetch_sportsbooks.main),
+        ("sleeper", fetch_sleeper.main),
+        ("summary", build_summary.main),
+    )
+    for name, fn in fetchers:
         try:
             fn(extra)
         except Exception:  # keep going, but surface the crash
