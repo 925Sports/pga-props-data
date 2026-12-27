@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:39:48Z",
+  "generated_at": "2026-12-27T16:26:41Z",
   "note": "status: ok = latest fetch returned rows; off_season_empty = source answered but has no golf props, saved snapshot kept; error = latest fetch failed or saved rows are unusable. last_non_empty_update = scraped_at stored in the file, null when saved rows are blank.",
   "sources": {
     "kalshi": {
@@ -26,14 +26,68 @@
       "notes": [
         "Underdog responded normally with 8931 lines across all sports but 0 golf lines"
       ]
+    },
+    "polymarket": {
+      "status": "ok",
+      "checked_at": "2026-12-27T16:25:54Z",
+      "last_success_at": "2026-12-27T16:25:54Z",
+      "rows_fetched": 71,
+      "notes": [
+        "wrote 71 rows -> polymarket_golf.csv",
+        "open golf events: 10"
+      ]
+    },
+    "fanduel": {
+      "status": "ok",
+      "checked_at": "2026-12-27T16:26:14Z",
+      "last_success_at": "2026-12-27T16:26:14Z",
+      "rows_fetched": 95,
+      "notes": [
+        "wrote 95 rows -> fanduel_golf.csv",
+        "events: TGL 2027, The Masters 2027"
+      ]
+    },
+    "sportsbooks": {
+      "status": "ok",
+      "checked_at": "2026-12-27T16:26:36Z",
+      "last_success_at": "2026-12-27T16:26:36Z",
+      "rows_fetched": 615,
+      "notes": [
+        "outrights: unchanged (456 rows) -> dg_outrights_books.csv; events: Hero World Challenge (2026-12-06 13:33:57 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
+        "matchups: unchanged (159 rows) -> dg_matchups_books.csv; events: Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "Data Golf prices last updated 2026-12-06 15:31 UTC (21 days ago) for Hero World Challenge; snapshot of the last event, not live odds"
+      ]
+    },
+    "sleeper": {
+      "status": "off_season_empty",
+      "checked_at": "2026-12-27T16:25:55Z",
+      "last_success_at": null,
+      "rows_fetched": 0,
+      "notes": [
+        "Sleeper responded normally with 3551 lines across all sports but 0 golf lines"
+      ]
     }
   },
   "files": {
+    "data/fanduel/fanduel_golf.csv": {
+      "source": "fanduel",
+      "status": "ok",
+      "rows": 95,
+      "last_non_empty_update": "2026-12-27T16:26:13Z",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-27T16:26:14Z",
+      "source_last_success_at": "2026-12-27T16:26:14Z",
+      "rows_fetched_last_run": 95,
+      "notes": [
+        "wrote 95 rows -> fanduel_golf.csv",
+        "events: TGL 2027, The Masters 2027"
+      ]
+    },
     "data/kalshi/all_kalshi.csv": {
       "source": "kalshi",
       "status": "ok",
       "rows": 52,
-      "last_non_empty_update": "2026-12-25T04:38:31Z",
+      "last_non_empty_update": "2026-12-27T16:24:35Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-25T04:38:42Z",
       "source_last_success_at": "2026-12-25T04:38:42Z",
@@ -161,12 +215,26 @@
       "source": "kalshi",
       "status": "ok",
       "rows": 52,
-      "last_non_empty_update": "2026-12-25T04:38:31Z",
+      "last_non_empty_update": "2026-12-27T16:24:35Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-25T04:38:42Z",
       "source_last_success_at": "2026-12-25T04:38:42Z",
       "rows_fetched_last_run": 52,
       "notes": []
+    },
+    "data/polymarket/polymarket_golf.csv": {
+      "source": "polymarket",
+      "status": "ok",
+      "rows": 71,
+      "last_non_empty_update": "2026-12-27T16:25:54Z",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-27T16:25:54Z",
+      "source_last_success_at": "2026-12-27T16:25:54Z",
+      "rows_fetched_last_run": 71,
+      "notes": [
+        "wrote 71 rows -> polymarket_golf.csv",
+        "open golf events: 10"
+      ]
     },
     "data/prizepicks/prizepicks_golf.csv": {
       "source": "prizepicks",
@@ -180,6 +248,49 @@
       "notes": [
         "latest fetch: source has no golf props right now (off-season); kept saved snapshot",
         "empty slates: PGA, LPGA, LIVGOLF, EUROGOLF"
+      ]
+    },
+    "data/sportsbooks/dg_matchups_books.csv": {
+      "source": "sportsbooks",
+      "status": "ok",
+      "rows": 159,
+      "last_non_empty_update": "2026-12-27T16:25:55Z",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-27T16:26:36Z",
+      "source_last_success_at": "2026-12-27T16:26:36Z",
+      "rows_fetched_last_run": 615,
+      "notes": [
+        "outrights: unchanged (456 rows) -> dg_outrights_books.csv; events: Hero World Challenge (2026-12-06 13:33:57 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
+        "matchups: unchanged (159 rows) -> dg_matchups_books.csv; events: Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "Data Golf prices last updated 2026-12-06 15:31 UTC (21 days ago) for Hero World Challenge; snapshot of the last event, not live odds"
+      ]
+    },
+    "data/sportsbooks/dg_outrights_books.csv": {
+      "source": "sportsbooks",
+      "status": "ok",
+      "rows": 456,
+      "last_non_empty_update": "2026-12-27T16:25:55Z",
+      "source_status": "ok",
+      "source_checked_at": "2026-12-27T16:26:36Z",
+      "source_last_success_at": "2026-12-27T16:26:36Z",
+      "rows_fetched_last_run": 615,
+      "notes": [
+        "outrights: unchanged (456 rows) -> dg_outrights_books.csv; events: Hero World Challenge (2026-12-06 13:33:57 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
+        "matchups: unchanged (159 rows) -> dg_matchups_books.csv; events: Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "Data Golf prices last updated 2026-12-06 15:31 UTC (21 days ago) for Hero World Challenge; snapshot of the last event, not live odds"
+      ]
+    },
+    "data/summary/all_books_summary.csv": {
+      "source": "summary",
+      "status": "ok",
+      "rows": 994,
+      "last_non_empty_update": "2026-12-27T16:26:13Z",
+      "source_status": null,
+      "source_checked_at": null,
+      "source_last_success_at": null,
+      "rows_fetched_last_run": null,
+      "notes": [
+        "built from saved snapshots; sources not ok on latest run: prizepicks, sleeper, underdog"
       ]
     },
     "data/underdog/underdog_lines.csv": {

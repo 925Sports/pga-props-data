@@ -1,0 +1,56 @@
+[
+ {
+  "status": "active",
+  "sport": "nfl",
+  "subject_id": "10879",
+  "game_id": "202611602",
+  "game_status": "pre_game",
+  "market_type": "sacks_over_under_player_10879",
+  "wager_type": "sacks",
+  "line_type": "normal",
+  "outcome_type": "over_under",
+  "options": [
+   {
+    "outcome": "over",
+    "outcome_value": 0.5,
+    "payout_multiplier": "2.90",
+    "line_id": "1442930297288024083",
+    "subject_id": "10879"
+   },
+   {
+    "outcome": "under",
+    "outcome_value": 0.5,
+    "payout_multiplier": "1.25",
+    "line_id": "1442930297288024084",
+    "subject_id": "10879"
+   }
+  ]
+ },
+ {
+  "status": "active",
+  "sport": "nfl",
+  "subject_id": "10899",
+  "game_id": "202611602",
+  "game_status": "pre_game",
+  "market_type": "sacks_over_under_player_10899",
+  "wager_type": "sacks",
+  "line_type": "normal",
+  "outcome_type": "over_under",
+  "options": [
+   {
+    "outcome": "over",
+    "outcome_value": 0.5,
+    "payout_multiplier": "3.11",
+    "line_id": "1442889531480117249",
+    "subject_id": "10899"
+   },
+   {
+    "outcome": "under",
+    "outcome_value": 0.5,
+    "payout_multiplier": "1.21",
+    "line_id": "1442889531480117252",
+    "subject_id": "10899"
+   }
+  ]
+ }
+]

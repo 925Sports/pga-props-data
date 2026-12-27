@@ -37,7 +37,64 @@
       "notes": [
         "Underdog responded normally with 8931 lines across all sports but 0 golf lines"
       ]
+    },
+    "polymarket": {
+      "status": "ok",
+      "checked_at": "2026-12-27T16:25:54Z",
+      "rows_fetched": 71,
+      "last_success_at": "2026-12-27T16:25:54Z",
+      "last_error_at": null,
+      "files": [
+        "data/polymarket/polymarket_golf.csv"
+      ],
+      "notes": [
+        "wrote 71 rows -> polymarket_golf.csv",
+        "open golf events: 10"
+      ]
+    },
+    "fanduel": {
+      "status": "ok",
+      "checked_at": "2026-12-27T16:26:14Z",
+      "rows_fetched": 95,
+      "last_success_at": "2026-12-27T16:26:14Z",
+      "last_error_at": null,
+      "files": [
+        "data/fanduel/fanduel_golf.csv"
+      ],
+      "notes": [
+        "wrote 95 rows -> fanduel_golf.csv",
+        "events: TGL 2027, The Masters 2027"
+      ]
+    },
+    "sportsbooks": {
+      "status": "ok",
+      "checked_at": "2026-12-27T16:26:36Z",
+      "rows_fetched": 615,
+      "last_success_at": "2026-12-27T16:26:36Z",
+      "last_error_at": null,
+      "files": [
+        "data/sportsbooks/dg_outrights_books.csv",
+        "data/sportsbooks/dg_matchups_books.csv"
+      ],
+      "notes": [
+        "outrights: unchanged (456 rows) -> dg_outrights_books.csv; events: Hero World Challenge (2026-12-06 13:33:57 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
+        "matchups: unchanged (159 rows) -> dg_matchups_books.csv; events: Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "Data Golf prices last updated 2026-12-06 15:31 UTC (21 days ago) for Hero World Challenge; snapshot of the last event, not live odds"
+      ]
+    },
+    "sleeper": {
+      "status": "off_season_empty",
+      "checked_at": "2026-12-27T16:25:55Z",
+      "rows_fetched": 0,
+      "last_success_at": null,
+      "last_error_at": null,
+      "files": [
+        "data/sleeper/sleeper_golf.csv"
+      ],
+      "notes": [
+        "Sleeper responded normally with 3551 lines across all sports but 0 golf lines"
+      ]
     }
   },
-  "updated_at": "2026-12-25T04:39:48Z"
+  "updated_at": "2026-12-27T16:26:36Z"
 }

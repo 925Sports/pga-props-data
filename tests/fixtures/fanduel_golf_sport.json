@@ -1,0 +1,201 @@
+{
+ "attachments": {
+  "competitions": {
+   "12796107": {
+    "name": "The Masters 2027",
+    "competitionId": 12796107,
+    "eventTypeId": 3,
+    "eventId": 35486325
+   },
+   "12849810": {
+    "name": "TGL 2027",
+    "competitionId": 12849810,
+    "eventTypeId": 3,
+    "eventId": 36412547
+   }
+  },
+  "events": {
+   "35486325": {
+    "eventId": 35486325,
+    "name": "The Masters 2027",
+    "eventTypeId": 3,
+    "competitionId": 12796107,
+    "countryCode": "US",
+    "openDate": "2027-04-08T11:00:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   }
+  },
+  "markets": {
+   "734.164072933": {
+    "marketId": "734.164072933",
+    "eventTypeId": 3,
+    "competitionId": 12796107,
+    "eventId": 35486325,
+    "exchangeMarketId": "1.256748386",
+    "marketName": "Winner",
+    "marketTime": "2027-04-08T11:00:00.000Z",
+    "marketType": "OUTRIGHT_BETTING",
+    "bspMarket": false,
+    "sgmMarket": false,
+    "inPlay": false,
+    "numberOfRunners": 88,
+    "numberOfActiveRunners": 88,
+    "numberOfWinners": 1,
+    "sortPriority": -9999,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "COMPETITION"
+    ],
+    "runners": [
+     {
+      "selectionId": 14753599,
+      "handicap": 0,
+      "runnerName": "Scottie Scheffler",
+      "sortPriority": 1,
+      "result": {},
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/locations/countries/icons/united_states.png",
+      "nameAbbr": "Scottie Scheffler",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 380,
+        "americanOddsInt": 380
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 4.8
+        },
+        "fractionalOdds": {
+         "numerator": 38,
+         "denominator": 10
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 45143477,
+      "handicap": 0,
+      "runnerName": "Rory McIlroy",
+      "sortPriority": 2,
+      "result": {},
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/locations/countries/icons/northern_ireland.png",
+      "nameAbbr": "Rory McIlroy",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 750,
+        "americanOddsInt": 750
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 8.5
+        },
+        "fractionalOdds": {
+         "numerator": 75,
+         "denominator": 10
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 13470178,
+      "handicap": 0,
+      "runnerName": "Jon Rahm",
+      "sortPriority": 3,
+      "result": {},
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/locations/countries/icons/spain.png",
+      "nameAbbr": "Jon Rahm",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 1300,
+        "americanOddsInt": 1300
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 14
+        },
+        "fractionalOdds": {
+         "numerator": 13,
+         "denominator": 1
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 60454219,
+      "handicap": 0,
+      "runnerName": "Ludvig Aberg",
+      "sortPriority": 4,
+      "result": {},
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/locations/countries/icons/sweden.png",
+      "nameAbbr": "Ludvig Aberg",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 1800,
+        "americanOddsInt": 1800
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 19
+        },
+        "fractionalOdds": {
+         "numerator": 18,
+         "denominator": 1
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 24595230,
+      "handicap": 0,
+      "runnerName": "Cameron Young",
+      "sortPriority": 5,
+      "result": {},
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/locations/countries/icons/united_states.png",
+      "nameAbbr": "Cameron Young",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 1900,
+        "americanOddsInt": 1900
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 20
+        },
+        "fractionalOdds": {
+         "numerator": 19,
+         "denominator": 1
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": false,
+    "associatedMarkets": [
+     {
+      "eventId": 35486325,
+      "eventTypeId": 3,
+      "externalMarketId": "42.569949849"
+     }
+    ],
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   }
+  }
+ }
+}
