@@ -40,30 +40,30 @@
     },
     "polymarket": {
       "status": "ok",
-      "checked_at": "2026-12-27T16:25:54Z",
-      "rows_fetched": 71,
-      "last_success_at": "2026-12-27T16:25:54Z",
+      "checked_at": "2026-12-28T02:34:02Z",
+      "rows_fetched": 67,
+      "last_success_at": "2026-12-28T02:34:02Z",
       "last_error_at": null,
       "files": [
         "data/polymarket/polymarket_golf.csv"
       ],
       "notes": [
-        "wrote 71 rows -> polymarket_golf.csv",
-        "open golf events: 10"
+        "wrote 67 rows -> polymarket_golf.csv",
+        "open golf events: 8"
       ]
     },
     "fanduel": {
       "status": "ok",
-      "checked_at": "2026-12-27T22:44:56Z",
-      "rows_fetched": 88,
-      "last_success_at": "2026-12-27T22:44:56Z",
+      "checked_at": "2026-12-28T02:34:03Z",
+      "rows_fetched": 95,
+      "last_success_at": "2026-12-28T02:34:03Z",
       "last_error_at": null,
       "files": [
         "data/fanduel/fanduel_golf.csv"
       ],
       "notes": [
-        "unchanged (88 rows) -> fanduel_golf.csv",
-        "events: The Masters 2027"
+        "wrote 95 rows -> fanduel_golf.csv",
+        "events: TGL 2027, The Masters 2027"
       ]
     },
     "sportsbooks": {
@@ -96,5 +96,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T22:44:57Z"
+  "updated_at": "2026-12-28T02:34:03Z"
 }
