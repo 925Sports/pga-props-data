@@ -54,15 +54,15 @@
     },
     "fanduel": {
       "status": "ok",
-      "checked_at": "2026-12-28T02:34:03Z",
+      "checked_at": "2026-12-28T10:42:08Z",
       "rows_fetched": 95,
-      "last_success_at": "2026-12-28T02:34:03Z",
+      "last_success_at": "2026-12-28T10:42:08Z",
       "last_error_at": null,
       "files": [
         "data/fanduel/fanduel_golf.csv"
       ],
       "notes": [
-        "wrote 95 rows -> fanduel_golf.csv",
+        "unchanged (95 rows) -> fanduel_golf.csv",
         "events: TGL 2027, The Masters 2027"
       ]
     },
@@ -96,5 +96,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T02:34:03Z"
+  "updated_at": "2026-12-28T10:42:08Z"
 }
