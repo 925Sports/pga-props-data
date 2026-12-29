@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:17:37Z",
+  "generated_at": "2026-12-29T11:53:54Z",
   "note": "status: ok = latest fetch returned rows; off_season_empty = source answered but has no golf props, saved snapshot kept; error = latest fetch failed or saved rows are unusable. last_non_empty_update = scraped_at stored in the file, null when saved rows are blank.",
   "sources": {
     "kalshi": {
@@ -39,11 +39,11 @@
     },
     "fanduel": {
       "status": "ok",
-      "checked_at": "2026-12-28T21:17:36Z",
-      "last_success_at": "2026-12-28T21:17:36Z",
+      "checked_at": "2026-12-29T11:53:53Z",
+      "last_success_at": "2026-12-29T11:53:53Z",
       "rows_fetched": 95,
       "notes": [
-        "wrote 95 rows -> fanduel_golf.csv",
+        "unchanged (95 rows) -> fanduel_golf.csv",
         "events: TGL 2027, The Masters 2027"
       ]
     },
@@ -73,13 +73,13 @@
       "source": "fanduel",
       "status": "ok",
       "rows": 95,
-      "last_non_empty_update": "2026-12-28T21:17:35Z",
+      "last_non_empty_update": "2026-12-29T03:52:12Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-28T21:17:36Z",
-      "source_last_success_at": "2026-12-28T21:17:36Z",
+      "source_checked_at": "2026-12-29T11:53:53Z",
+      "source_last_success_at": "2026-12-29T11:53:53Z",
       "rows_fetched_last_run": 95,
       "notes": [
-        "wrote 95 rows -> fanduel_golf.csv",
+        "unchanged (95 rows) -> fanduel_golf.csv",
         "events: TGL 2027, The Masters 2027"
       ]
     },
@@ -87,7 +87,7 @@
       "source": "kalshi",
       "status": "ok",
       "rows": 52,
-      "last_non_empty_update": "2026-12-28T21:16:12Z",
+      "last_non_empty_update": "2026-12-29T11:52:35Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-25T04:38:42Z",
       "source_last_success_at": "2026-12-25T04:38:42Z",
@@ -215,7 +215,7 @@
       "source": "kalshi",
       "status": "ok",
       "rows": 52,
-      "last_non_empty_update": "2026-12-28T21:16:12Z",
+      "last_non_empty_update": "2026-12-29T11:52:35Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-25T04:38:42Z",
       "source_last_success_at": "2026-12-25T04:38:42Z",
@@ -226,7 +226,7 @@
       "source": "polymarket",
       "status": "ok",
       "rows": 67,
-      "last_non_empty_update": "2026-12-28T21:17:35Z",
+      "last_non_empty_update": "2026-12-29T11:53:53Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-28T02:34:02Z",
       "source_last_success_at": "2026-12-28T02:34:02Z",
@@ -254,7 +254,7 @@
       "source": "sportsbooks",
       "status": "ok",
       "rows": 476,
-      "last_non_empty_update": "2026-12-28T21:17:36Z",
+      "last_non_empty_update": "2026-12-29T11:53:53Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-28T21:17:36Z",
       "source_last_success_at": "2026-12-28T21:17:36Z",
@@ -269,7 +269,7 @@
       "source": "sportsbooks",
       "status": "ok",
       "rows": 3307,
-      "last_non_empty_update": "2026-12-28T21:17:36Z",
+      "last_non_empty_update": "2026-12-29T11:53:53Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-28T21:17:36Z",
       "source_last_success_at": "2026-12-28T21:17:36Z",
@@ -284,7 +284,7 @@
       "source": "summary",
       "status": "ok",
       "rows": 4475,
-      "last_non_empty_update": "2026-12-28T21:17:36Z",
+      "last_non_empty_update": "2026-12-29T11:53:53Z",
       "source_status": null,
       "source_checked_at": null,
       "source_last_success_at": null,
