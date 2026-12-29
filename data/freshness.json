@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:30:38Z",
+  "generated_at": "2026-12-29T19:28:05Z",
   "note": "status: ok = latest fetch returned rows; off_season_empty = source answered but has no golf props, saved snapshot kept; error = latest fetch failed or saved rows are unusable. last_non_empty_update = scraped_at stored in the file, null when saved rows are blank.",
   "sources": {
     "kalshi": {
@@ -29,32 +29,32 @@
     },
     "polymarket": {
       "status": "ok",
-      "checked_at": "2026-12-28T02:34:02Z",
-      "last_success_at": "2026-12-28T02:34:02Z",
-      "rows_fetched": 67,
+      "checked_at": "2026-12-29T19:28:02Z",
+      "last_success_at": "2026-12-29T19:28:02Z",
+      "rows_fetched": 66,
       "notes": [
-        "wrote 67 rows -> polymarket_golf.csv",
-        "open golf events: 8"
+        "wrote 66 rows -> polymarket_golf.csv",
+        "open golf events: 7"
       ]
     },
     "fanduel": {
       "status": "ok",
-      "checked_at": "2026-12-29T11:53:53Z",
-      "last_success_at": "2026-12-29T11:53:53Z",
-      "rows_fetched": 95,
+      "checked_at": "2026-12-29T19:28:04Z",
+      "last_success_at": "2026-12-29T19:28:04Z",
+      "rows_fetched": 97,
       "notes": [
-        "unchanged (95 rows) -> fanduel_golf.csv",
-        "events: TGL 2027, The Masters 2027"
+        "wrote 97 rows -> fanduel_golf.csv",
+        "events: TGL 2027, The Bay Golf Club v New York Golf Club, The Masters 2027"
       ]
     },
     "sportsbooks": {
       "status": "ok",
-      "checked_at": "2026-12-29T16:30:38Z",
-      "last_success_at": "2026-12-29T16:30:38Z",
-      "rows_fetched": 3783,
+      "checked_at": "2026-12-29T19:28:04Z",
+      "last_success_at": "2026-12-29T19:28:04Z",
+      "rows_fetched": 3665,
       "notes": [
-        "outrights: unchanged (3307 rows) -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
-        "matchups: unchanged (476 rows) -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "outrights: wrote 3189 rows -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
+        "matchups: wrote 476 rows -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
         "Data Golf prices last updated 2026-12-13 03:34 UTC (17 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
       ]
     },
@@ -72,22 +72,22 @@
     "data/fanduel/fanduel_golf.csv": {
       "source": "fanduel",
       "status": "ok",
-      "rows": 95,
-      "last_non_empty_update": "2026-12-29T03:52:12Z",
+      "rows": 97,
+      "last_non_empty_update": "2026-12-29T19:28:02Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-29T11:53:53Z",
-      "source_last_success_at": "2026-12-29T11:53:53Z",
-      "rows_fetched_last_run": 95,
+      "source_checked_at": "2026-12-29T19:28:04Z",
+      "source_last_success_at": "2026-12-29T19:28:04Z",
+      "rows_fetched_last_run": 97,
       "notes": [
-        "unchanged (95 rows) -> fanduel_golf.csv",
-        "events: TGL 2027, The Masters 2027"
+        "wrote 97 rows -> fanduel_golf.csv",
+        "events: TGL 2027, The Bay Golf Club v New York Golf Club, The Masters 2027"
       ]
     },
     "data/kalshi/all_kalshi.csv": {
       "source": "kalshi",
       "status": "ok",
       "rows": 53,
-      "last_non_empty_update": "2026-12-29T16:29:16Z",
+      "last_non_empty_update": "2026-12-29T19:26:39Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-29T16:29:27Z",
       "source_last_success_at": "2026-12-29T16:29:27Z",
@@ -215,7 +215,7 @@
       "source": "kalshi",
       "status": "ok",
       "rows": 53,
-      "last_non_empty_update": "2026-12-29T16:29:16Z",
+      "last_non_empty_update": "2026-12-29T19:26:39Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-29T16:29:27Z",
       "source_last_success_at": "2026-12-29T16:29:27Z",
@@ -225,15 +225,15 @@
     "data/polymarket/polymarket_golf.csv": {
       "source": "polymarket",
       "status": "ok",
-      "rows": 67,
-      "last_non_empty_update": "2026-12-29T16:30:37Z",
+      "rows": 66,
+      "last_non_empty_update": "2026-12-29T19:28:02Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-28T02:34:02Z",
-      "source_last_success_at": "2026-12-28T02:34:02Z",
-      "rows_fetched_last_run": 67,
+      "source_checked_at": "2026-12-29T19:28:02Z",
+      "source_last_success_at": "2026-12-29T19:28:02Z",
+      "rows_fetched_last_run": 66,
       "notes": [
-        "wrote 67 rows -> polymarket_golf.csv",
-        "open golf events: 8"
+        "wrote 66 rows -> polymarket_golf.csv",
+        "open golf events: 7"
       ]
     },
     "data/prizepicks/prizepicks_golf.csv": {
@@ -254,37 +254,37 @@
       "source": "sportsbooks",
       "status": "ok",
       "rows": 476,
-      "last_non_empty_update": "2026-12-29T11:53:53Z",
+      "last_non_empty_update": "2026-12-29T19:28:04Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-29T16:30:38Z",
-      "source_last_success_at": "2026-12-29T16:30:38Z",
-      "rows_fetched_last_run": 3783,
+      "source_checked_at": "2026-12-29T19:28:04Z",
+      "source_last_success_at": "2026-12-29T19:28:04Z",
+      "rows_fetched_last_run": 3665,
       "notes": [
-        "outrights: unchanged (3307 rows) -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
-        "matchups: unchanged (476 rows) -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "outrights: wrote 3189 rows -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
+        "matchups: wrote 476 rows -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
         "Data Golf prices last updated 2026-12-13 03:34 UTC (17 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
       ]
     },
     "data/sportsbooks/dg_outrights_books.csv": {
       "source": "sportsbooks",
       "status": "ok",
-      "rows": 3307,
-      "last_non_empty_update": "2026-12-29T11:53:53Z",
+      "rows": 3189,
+      "last_non_empty_update": "2026-12-29T19:28:04Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-29T16:30:38Z",
-      "source_last_success_at": "2026-12-29T16:30:38Z",
-      "rows_fetched_last_run": 3783,
+      "source_checked_at": "2026-12-29T19:28:04Z",
+      "source_last_success_at": "2026-12-29T19:28:04Z",
+      "rows_fetched_last_run": 3665,
       "notes": [
-        "outrights: unchanged (3307 rows) -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
-        "matchups: unchanged (476 rows) -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "outrights: wrote 3189 rows -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
+        "matchups: wrote 476 rows -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
         "Data Golf prices last updated 2026-12-13 03:34 UTC (17 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
       ]
     },
     "data/summary/all_books_summary.csv": {
       "source": "summary",
       "status": "ok",
-      "rows": 4476,
-      "last_non_empty_update": "2026-12-29T16:30:37Z",
+      "rows": 4359,
+      "last_non_empty_update": "2026-12-29T19:28:04Z",
       "source_status": null,
       "source_checked_at": null,
       "source_last_success_at": null,
