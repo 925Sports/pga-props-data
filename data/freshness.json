@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T11:53:54Z",
+  "generated_at": "2026-12-29T16:30:38Z",
   "note": "status: ok = latest fetch returned rows; off_season_empty = source answered but has no golf props, saved snapshot kept; error = latest fetch failed or saved rows are unusable. last_non_empty_update = scraped_at stored in the file, null when saved rows are blank.",
   "sources": {
     "kalshi": {
       "status": "ok",
-      "checked_at": "2026-12-25T04:38:42Z",
-      "last_success_at": "2026-12-25T04:38:42Z",
-      "rows_fetched": 52,
+      "checked_at": "2026-12-29T16:29:27Z",
+      "last_success_at": "2026-12-29T16:29:27Z",
+      "rows_fetched": 53,
       "notes": []
     },
     "prizepicks": {
@@ -49,13 +49,13 @@
     },
     "sportsbooks": {
       "status": "ok",
-      "checked_at": "2026-12-28T21:17:36Z",
-      "last_success_at": "2026-12-28T21:17:36Z",
+      "checked_at": "2026-12-29T16:30:38Z",
+      "last_success_at": "2026-12-29T16:30:38Z",
       "rows_fetched": 3783,
       "notes": [
-        "outrights: wrote 3307 rows -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
-        "matchups: wrote 476 rows -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
-        "Data Golf prices last updated 2026-12-13 03:34 UTC (16 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
+        "outrights: unchanged (3307 rows) -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
+        "matchups: unchanged (476 rows) -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "Data Golf prices last updated 2026-12-13 03:34 UTC (17 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
       ]
     },
     "sleeper": {
@@ -86,12 +86,12 @@
     "data/kalshi/all_kalshi.csv": {
       "source": "kalshi",
       "status": "ok",
-      "rows": 52,
-      "last_non_empty_update": "2026-12-29T11:52:35Z",
+      "rows": 53,
+      "last_non_empty_update": "2026-12-29T16:29:16Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-25T04:38:42Z",
-      "source_last_success_at": "2026-12-25T04:38:42Z",
-      "rows_fetched_last_run": 52,
+      "source_checked_at": "2026-12-29T16:29:27Z",
+      "source_last_success_at": "2026-12-29T16:29:27Z",
+      "rows_fetched_last_run": 53,
       "notes": []
     },
     "data/kalshi/kxpgah2h.csv": {
@@ -100,9 +100,9 @@
       "rows": 12,
       "last_non_empty_update": "2026-12-06T21:24:32.704039+00:00",
       "source_status": "ok",
-      "source_checked_at": "2026-12-25T04:38:42Z",
-      "source_last_success_at": "2026-12-25T04:38:42Z",
-      "rows_fetched_last_run": 52,
+      "source_checked_at": "2026-12-29T16:29:27Z",
+      "source_last_success_at": "2026-12-29T16:29:27Z",
+      "rows_fetched_last_run": 53,
       "notes": [
         "no open markets for this series on the latest fetch; saved snapshot kept"
       ]
@@ -113,9 +113,9 @@
       "rows": 145,
       "last_non_empty_update": "2026-11-20T13:53:57.492719+00:00",
       "source_status": "ok",
-      "source_checked_at": "2026-12-25T04:38:42Z",
-      "source_last_success_at": "2026-12-25T04:38:42Z",
-      "rows_fetched_last_run": 52,
+      "source_checked_at": "2026-12-29T16:29:27Z",
+      "source_last_success_at": "2026-12-29T16:29:27Z",
+      "rows_fetched_last_run": 53,
       "notes": [
         "no open markets for this series on the latest fetch; saved snapshot kept"
       ]
@@ -126,9 +126,9 @@
       "rows": 16,
       "last_non_empty_update": "2026-12-11T21:09:33.426484+00:00",
       "source_status": "ok",
-      "source_checked_at": "2026-12-25T04:38:42Z",
-      "source_last_success_at": "2026-12-25T04:38:42Z",
-      "rows_fetched_last_run": 52,
+      "source_checked_at": "2026-12-29T16:29:27Z",
+      "source_last_success_at": "2026-12-29T16:29:27Z",
+      "rows_fetched_last_run": 53,
       "notes": [
         "no open markets for this series on the latest fetch; saved snapshot kept"
       ]
@@ -139,9 +139,9 @@
       "rows": 16,
       "last_non_empty_update": "2026-12-12T22:39:31.927393+00:00",
       "source_status": "ok",
-      "source_checked_at": "2026-12-25T04:38:42Z",
-      "source_last_success_at": "2026-12-25T04:38:42Z",
-      "rows_fetched_last_run": 52,
+      "source_checked_at": "2026-12-29T16:29:27Z",
+      "source_last_success_at": "2026-12-29T16:29:27Z",
+      "rows_fetched_last_run": 53,
       "notes": [
         "no open markets for this series on the latest fetch; saved snapshot kept"
       ]
@@ -152,9 +152,9 @@
       "rows": 160,
       "last_non_empty_update": "2026-12-12T22:39:32.118979+00:00",
       "source_status": "ok",
-      "source_checked_at": "2026-12-25T04:38:42Z",
-      "source_last_success_at": "2026-12-25T04:38:42Z",
-      "rows_fetched_last_run": 52,
+      "source_checked_at": "2026-12-29T16:29:27Z",
+      "source_last_success_at": "2026-12-29T16:29:27Z",
+      "rows_fetched_last_run": 53,
       "notes": [
         "no open markets for this series on the latest fetch; saved snapshot kept"
       ]
@@ -165,9 +165,9 @@
       "rows": 4,
       "last_non_empty_update": "2026-12-06T21:24:32.012350+00:00",
       "source_status": "ok",
-      "source_checked_at": "2026-12-25T04:38:42Z",
-      "source_last_success_at": "2026-12-25T04:38:42Z",
-      "rows_fetched_last_run": 52,
+      "source_checked_at": "2026-12-29T16:29:27Z",
+      "source_last_success_at": "2026-12-29T16:29:27Z",
+      "rows_fetched_last_run": 53,
       "notes": [
         "no open markets for this series on the latest fetch; saved snapshot kept"
       ]
@@ -178,9 +178,9 @@
       "rows": 19,
       "last_non_empty_update": "2026-12-06T21:39:33.780436+00:00",
       "source_status": "ok",
-      "source_checked_at": "2026-12-25T04:38:42Z",
-      "source_last_success_at": "2026-12-25T04:38:42Z",
-      "rows_fetched_last_run": 52,
+      "source_checked_at": "2026-12-29T16:29:27Z",
+      "source_last_success_at": "2026-12-29T16:29:27Z",
+      "rows_fetched_last_run": 53,
       "notes": [
         "no open markets for this series on the latest fetch; saved snapshot kept"
       ]
@@ -191,9 +191,9 @@
       "rows": 66,
       "last_non_empty_update": "2026-11-23T20:09:35.827946+00:00",
       "source_status": "ok",
-      "source_checked_at": "2026-12-25T04:38:42Z",
-      "source_last_success_at": "2026-12-25T04:38:42Z",
-      "rows_fetched_last_run": 52,
+      "source_checked_at": "2026-12-29T16:29:27Z",
+      "source_last_success_at": "2026-12-29T16:29:27Z",
+      "rows_fetched_last_run": 53,
       "notes": [
         "no open markets for this series on the latest fetch; saved snapshot kept"
       ]
@@ -204,9 +204,9 @@
       "rows": 16,
       "last_non_empty_update": "2026-12-13T20:39:42.254124+00:00",
       "source_status": "ok",
-      "source_checked_at": "2026-12-25T04:38:42Z",
-      "source_last_success_at": "2026-12-25T04:38:42Z",
-      "rows_fetched_last_run": 52,
+      "source_checked_at": "2026-12-29T16:29:27Z",
+      "source_last_success_at": "2026-12-29T16:29:27Z",
+      "rows_fetched_last_run": 53,
       "notes": [
         "no open markets for this series on the latest fetch; saved snapshot kept"
       ]
@@ -214,19 +214,19 @@
     "data/kalshi/kxpgatour.csv": {
       "source": "kalshi",
       "status": "ok",
-      "rows": 52,
-      "last_non_empty_update": "2026-12-29T11:52:35Z",
+      "rows": 53,
+      "last_non_empty_update": "2026-12-29T16:29:16Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-25T04:38:42Z",
-      "source_last_success_at": "2026-12-25T04:38:42Z",
-      "rows_fetched_last_run": 52,
+      "source_checked_at": "2026-12-29T16:29:27Z",
+      "source_last_success_at": "2026-12-29T16:29:27Z",
+      "rows_fetched_last_run": 53,
       "notes": []
     },
     "data/polymarket/polymarket_golf.csv": {
       "source": "polymarket",
       "status": "ok",
       "rows": 67,
-      "last_non_empty_update": "2026-12-29T11:53:53Z",
+      "last_non_empty_update": "2026-12-29T16:30:37Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-28T02:34:02Z",
       "source_last_success_at": "2026-12-28T02:34:02Z",
@@ -256,13 +256,13 @@
       "rows": 476,
       "last_non_empty_update": "2026-12-29T11:53:53Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-28T21:17:36Z",
-      "source_last_success_at": "2026-12-28T21:17:36Z",
+      "source_checked_at": "2026-12-29T16:30:38Z",
+      "source_last_success_at": "2026-12-29T16:30:38Z",
       "rows_fetched_last_run": 3783,
       "notes": [
-        "outrights: wrote 3307 rows -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
-        "matchups: wrote 476 rows -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
-        "Data Golf prices last updated 2026-12-13 03:34 UTC (16 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
+        "outrights: unchanged (3307 rows) -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
+        "matchups: unchanged (476 rows) -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "Data Golf prices last updated 2026-12-13 03:34 UTC (17 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
       ]
     },
     "data/sportsbooks/dg_outrights_books.csv": {
@@ -271,20 +271,20 @@
       "rows": 3307,
       "last_non_empty_update": "2026-12-29T11:53:53Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-28T21:17:36Z",
-      "source_last_success_at": "2026-12-28T21:17:36Z",
+      "source_checked_at": "2026-12-29T16:30:38Z",
+      "source_last_success_at": "2026-12-29T16:30:38Z",
       "rows_fetched_last_run": 3783,
       "notes": [
-        "outrights: wrote 3307 rows -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
-        "matchups: wrote 476 rows -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
-        "Data Golf prices last updated 2026-12-13 03:34 UTC (16 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
+        "outrights: unchanged (3307 rows) -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
+        "matchups: unchanged (476 rows) -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "Data Golf prices last updated 2026-12-13 03:34 UTC (17 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
       ]
     },
     "data/summary/all_books_summary.csv": {
       "source": "summary",
       "status": "ok",
-      "rows": 4475,
-      "last_non_empty_update": "2026-12-29T11:53:53Z",
+      "rows": 4476,
+      "last_non_empty_update": "2026-12-29T16:30:37Z",
       "source_status": null,
       "source_checked_at": null,
       "source_last_success_at": null,
