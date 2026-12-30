@@ -68,17 +68,17 @@
     },
     "sportsbooks": {
       "status": "ok",
-      "checked_at": "2026-12-30T21:52:58Z",
+      "checked_at": "2026-12-30T22:07:48Z",
       "rows_fetched": 3783,
-      "last_success_at": "2026-12-30T21:52:58Z",
+      "last_success_at": "2026-12-30T22:07:48Z",
       "last_error_at": null,
       "files": [
         "data/sportsbooks/dg_outrights_books.csv",
         "data/sportsbooks/dg_matchups_books.csv"
       ],
       "notes": [
-        "outrights: unchanged (3307 rows) -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
-        "matchups: unchanged (476 rows) -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "outrights: wrote 3307 rows -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
+        "matchups: wrote 476 rows -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
         "Data Golf prices last updated 2026-12-13 03:34 UTC (18 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
       ]
     },
@@ -96,5 +96,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T21:52:58Z"
+  "updated_at": "2026-12-30T22:07:48Z"
 }
