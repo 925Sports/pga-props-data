@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:52:46Z",
+  "generated_at": "2026-12-31T19:52:47Z",
   "note": "status: ok = latest fetch returned rows; off_season_empty = source answered but has no golf props, saved snapshot kept; error = latest fetch failed or saved rows are unusable. last_non_empty_update = scraped_at stored in the file, null when saved rows are blank.",
   "sources": {
     "kalshi": {
@@ -49,12 +49,12 @@
     },
     "sportsbooks": {
       "status": "ok",
-      "checked_at": "2026-12-31T18:52:46Z",
-      "last_success_at": "2026-12-31T18:52:46Z",
+      "checked_at": "2026-12-31T19:52:46Z",
+      "last_success_at": "2026-12-31T19:52:46Z",
       "rows_fetched": 3783,
       "notes": [
         "outrights: wrote 3307 rows -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
-        "matchups: wrote 476 rows -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "matchups: unchanged (476 rows) -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
         "Data Golf prices last updated 2026-12-13 03:34 UTC (19 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
       ]
     },
@@ -87,7 +87,7 @@
       "source": "kalshi",
       "status": "ok",
       "rows": 53,
-      "last_non_empty_update": "2026-12-31T18:51:26Z",
+      "last_non_empty_update": "2026-12-31T19:51:26Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-29T16:29:27Z",
       "source_last_success_at": "2026-12-29T16:29:27Z",
@@ -215,7 +215,7 @@
       "source": "kalshi",
       "status": "ok",
       "rows": 53,
-      "last_non_empty_update": "2026-12-31T18:51:26Z",
+      "last_non_empty_update": "2026-12-31T19:51:26Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-29T16:29:27Z",
       "source_last_success_at": "2026-12-29T16:29:27Z",
@@ -226,7 +226,7 @@
       "source": "polymarket",
       "status": "ok",
       "rows": 66,
-      "last_non_empty_update": "2026-12-31T18:52:44Z",
+      "last_non_empty_update": "2026-12-31T19:52:44Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-31T09:52:43Z",
       "source_last_success_at": "2026-12-31T09:52:43Z",
@@ -254,14 +254,14 @@
       "source": "sportsbooks",
       "status": "ok",
       "rows": 476,
-      "last_non_empty_update": "2026-12-31T18:52:46Z",
+      "last_non_empty_update": "2026-12-31T19:38:01Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-31T18:52:46Z",
-      "source_last_success_at": "2026-12-31T18:52:46Z",
+      "source_checked_at": "2026-12-31T19:52:46Z",
+      "source_last_success_at": "2026-12-31T19:52:46Z",
       "rows_fetched_last_run": 3783,
       "notes": [
         "outrights: wrote 3307 rows -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
-        "matchups: wrote 476 rows -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "matchups: unchanged (476 rows) -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
         "Data Golf prices last updated 2026-12-13 03:34 UTC (19 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
       ]
     },
@@ -269,14 +269,14 @@
       "source": "sportsbooks",
       "status": "ok",
       "rows": 3307,
-      "last_non_empty_update": "2026-12-31T18:52:46Z",
+      "last_non_empty_update": "2026-12-31T19:52:46Z",
       "source_status": "ok",
-      "source_checked_at": "2026-12-31T18:52:46Z",
-      "source_last_success_at": "2026-12-31T18:52:46Z",
+      "source_checked_at": "2026-12-31T19:52:46Z",
+      "source_last_success_at": "2026-12-31T19:52:46Z",
       "rows_fetched_last_run": 3783,
       "notes": [
         "outrights: wrote 3307 rows -> dg_outrights_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-12 18:39:04 UTC), Hero World Challenge (2026-12-06 13:33:57 UTC), Korn Ferry Tour Championship presented by Virginia's Richmond Region (2026-10-07 23:40:23 UTC); books: Bet365, BetMGM, BetOnline, Betway, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Skybet, Unibet, William Hill",
-        "matchups: wrote 476 rows -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
+        "matchups: unchanged (476 rows) -> dg_matchups_books.csv; events: AfrAsia Bank Mauritius Open (2026-12-13 03:34:00 UTC), Hero World Challenge (2026-12-06 15:31:00 UTC); books: Bet365, BetCRIS, BetMGM, BetOnline, Bovada, Caesars, DraftKings, FanDuel, Pinnacle, PointsBet, Unibet",
         "Data Golf prices last updated 2026-12-13 03:34 UTC (19 days ago) for AfrAsia Bank Mauritius Open, Hero World Challenge, Korn Ferry Tour Championship presented by Virginia's Richmond Region; snapshot of the last event, not live odds"
       ]
     },
@@ -284,7 +284,7 @@
       "source": "summary",
       "status": "ok",
       "rows": 4477,
-      "last_non_empty_update": "2026-12-31T18:52:46Z",
+      "last_non_empty_update": "2026-12-31T19:52:46Z",
       "source_status": null,
       "source_checked_at": null,
       "source_last_success_at": null,
