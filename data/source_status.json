@@ -13,8 +13,8 @@
       "notes": []
     },
     "prizepicks": {
-      "status": "error",
-      "checked_at": "2026-12-31T13:07:42Z",
+      "status": "off_season_empty",
+      "checked_at": "2026-12-31T13:22:52Z",
       "rows_fetched": 0,
       "last_success_at": null,
       "last_error_at": "2026-12-31T13:07:42Z",
@@ -22,8 +22,7 @@
         "data/prizepicks/prizepicks_golf.csv"
       ],
       "notes": [
-        "empty slates: PGA, LIVGOLF, EUROGOLF",
-        "LPGA: HTTP 521 from https://partner-api.prizepicks.com/projections?league_id=256&per_page=1000&single_stat=true: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-521/\",\"title\":\"Error 521: Web server is down\",\""
+        "empty slates: PGA, LPGA, LIVGOLF, EUROGOLF"
       ]
     },
     "underdog": {
@@ -97,5 +96,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-31T13:07:42Z"
+  "updated_at": "2026-12-31T13:22:52Z"
 }

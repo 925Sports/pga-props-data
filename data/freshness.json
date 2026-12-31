@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:07:46Z",
+  "generated_at": "2026-12-31T13:22:56Z",
   "note": "status: ok = latest fetch returned rows; off_season_empty = source answered but has no golf props, saved snapshot kept; error = latest fetch failed or saved rows are unusable. last_non_empty_update = scraped_at stored in the file, null when saved rows are blank.",
   "sources": {
     "kalshi": {
@@ -10,13 +10,12 @@
       "notes": []
     },
     "prizepicks": {
-      "status": "error",
-      "checked_at": "2026-12-31T13:07:42Z",
+      "status": "off_season_empty",
+      "checked_at": "2026-12-31T13:22:52Z",
       "last_success_at": null,
       "rows_fetched": 0,
       "notes": [
-        "empty slates: PGA, LIVGOLF, EUROGOLF",
-        "LPGA: HTTP 521 from https://partner-api.prizepicks.com/projections?league_id=256&per_page=1000&single_stat=true: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-521/\",\"title\":\"Error 521: Web server is down\",\""
+        "empty slates: PGA, LPGA, LIVGOLF, EUROGOLF"
       ]
     },
     "underdog": {
@@ -227,7 +226,7 @@
       "source": "polymarket",
       "status": "ok",
       "rows": 66,
-      "last_non_empty_update": "2026-12-31T13:07:44Z",
+      "last_non_empty_update": "2026-12-31T13:22:54Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-31T09:52:43Z",
       "source_last_success_at": "2026-12-31T09:52:43Z",
@@ -239,24 +238,23 @@
     },
     "data/prizepicks/prizepicks_golf.csv": {
       "source": "prizepicks",
-      "status": "error",
+      "status": "off_season_empty",
       "rows": 2,
       "last_non_empty_update": "2026-12-20T16:09:32.873378+00:00",
-      "source_status": "error",
-      "source_checked_at": "2026-12-31T13:07:42Z",
+      "source_status": "off_season_empty",
+      "source_checked_at": "2026-12-31T13:22:52Z",
       "source_last_success_at": null,
       "rows_fetched_last_run": 0,
       "notes": [
-        "latest fetch failed; kept saved snapshot",
-        "empty slates: PGA, LIVGOLF, EUROGOLF",
-        "LPGA: HTTP 521 from https://partner-api.prizepicks.com/projections?league_id=256&per_page=1000&single_stat=true: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-521/\",\"title\":\"Error 521: Web server is down\",\""
+        "latest fetch: source has no golf props right now (off-season); kept saved snapshot",
+        "empty slates: PGA, LPGA, LIVGOLF, EUROGOLF"
       ]
     },
     "data/sportsbooks/dg_matchups_books.csv": {
       "source": "sportsbooks",
       "status": "ok",
       "rows": 476,
-      "last_non_empty_update": "2026-12-31T13:07:46Z",
+      "last_non_empty_update": "2026-12-31T13:22:56Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-31T11:38:00Z",
       "source_last_success_at": "2026-12-31T11:38:00Z",
@@ -271,7 +269,7 @@
       "source": "sportsbooks",
       "status": "ok",
       "rows": 3307,
-      "last_non_empty_update": "2026-12-31T13:07:46Z",
+      "last_non_empty_update": "2026-12-31T13:22:56Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-31T11:38:00Z",
       "source_last_success_at": "2026-12-31T11:38:00Z",
@@ -286,7 +284,7 @@
       "source": "summary",
       "status": "ok",
       "rows": 4477,
-      "last_non_empty_update": "2026-12-31T13:07:46Z",
+      "last_non_empty_update": "2026-12-31T13:22:56Z",
       "source_status": null,
       "source_checked_at": null,
       "source_last_success_at": null,
