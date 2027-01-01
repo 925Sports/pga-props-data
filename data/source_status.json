@@ -40,16 +40,16 @@
     },
     "polymarket": {
       "status": "ok",
-      "checked_at": "2027-01-01T03:52:45Z",
-      "rows_fetched": 66,
-      "last_success_at": "2027-01-01T03:52:45Z",
+      "checked_at": "2027-01-01T14:08:02Z",
+      "rows_fetched": 65,
+      "last_success_at": "2027-01-01T14:08:02Z",
       "last_error_at": null,
       "files": [
         "data/polymarket/polymarket_golf.csv"
       ],
       "notes": [
-        "wrote 66 rows -> polymarket_golf.csv",
-        "open golf events: 7"
+        "wrote 65 rows -> polymarket_golf.csv",
+        "open golf events: 6"
       ]
     },
     "fanduel": {
@@ -96,5 +96,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-01T12:37:41Z"
+  "updated_at": "2027-01-01T14:08:02Z"
 }

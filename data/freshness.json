@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:37:41Z",
+  "generated_at": "2027-01-01T14:08:05Z",
   "note": "status: ok = latest fetch returned rows; off_season_empty = source answered but has no golf props, saved snapshot kept; error = latest fetch failed or saved rows are unusable. last_non_empty_update = scraped_at stored in the file, null when saved rows are blank.",
   "sources": {
     "kalshi": {
@@ -29,12 +29,12 @@
     },
     "polymarket": {
       "status": "ok",
-      "checked_at": "2027-01-01T03:52:45Z",
-      "last_success_at": "2027-01-01T03:52:45Z",
-      "rows_fetched": 66,
+      "checked_at": "2027-01-01T14:08:02Z",
+      "last_success_at": "2027-01-01T14:08:02Z",
+      "rows_fetched": 65,
       "notes": [
-        "wrote 66 rows -> polymarket_golf.csv",
-        "open golf events: 7"
+        "wrote 65 rows -> polymarket_golf.csv",
+        "open golf events: 6"
       ]
     },
     "fanduel": {
@@ -87,7 +87,7 @@
       "source": "kalshi",
       "status": "ok",
       "rows": 53,
-      "last_non_empty_update": "2027-01-01T12:36:22Z",
+      "last_non_empty_update": "2027-01-01T14:06:45Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-29T16:29:27Z",
       "source_last_success_at": "2026-12-29T16:29:27Z",
@@ -215,7 +215,7 @@
       "source": "kalshi",
       "status": "ok",
       "rows": 53,
-      "last_non_empty_update": "2027-01-01T12:36:22Z",
+      "last_non_empty_update": "2027-01-01T14:06:45Z",
       "source_status": "ok",
       "source_checked_at": "2026-12-29T16:29:27Z",
       "source_last_success_at": "2026-12-29T16:29:27Z",
@@ -225,15 +225,15 @@
     "data/polymarket/polymarket_golf.csv": {
       "source": "polymarket",
       "status": "ok",
-      "rows": 66,
-      "last_non_empty_update": "2027-01-01T12:37:39Z",
+      "rows": 65,
+      "last_non_empty_update": "2027-01-01T14:08:02Z",
       "source_status": "ok",
-      "source_checked_at": "2027-01-01T03:52:45Z",
-      "source_last_success_at": "2027-01-01T03:52:45Z",
-      "rows_fetched_last_run": 66,
+      "source_checked_at": "2027-01-01T14:08:02Z",
+      "source_last_success_at": "2027-01-01T14:08:02Z",
+      "rows_fetched_last_run": 65,
       "notes": [
-        "wrote 66 rows -> polymarket_golf.csv",
-        "open golf events: 7"
+        "wrote 65 rows -> polymarket_golf.csv",
+        "open golf events: 6"
       ]
     },
     "data/prizepicks/prizepicks_golf.csv": {
@@ -254,7 +254,7 @@
       "source": "sportsbooks",
       "status": "ok",
       "rows": 476,
-      "last_non_empty_update": "2027-01-01T12:37:41Z",
+      "last_non_empty_update": "2027-01-01T14:08:04Z",
       "source_status": "ok",
       "source_checked_at": "2027-01-01T12:37:41Z",
       "source_last_success_at": "2027-01-01T12:37:41Z",
@@ -269,7 +269,7 @@
       "source": "sportsbooks",
       "status": "ok",
       "rows": 3307,
-      "last_non_empty_update": "2027-01-01T12:37:41Z",
+      "last_non_empty_update": "2027-01-01T14:08:04Z",
       "source_status": "ok",
       "source_checked_at": "2027-01-01T12:37:41Z",
       "source_last_success_at": "2027-01-01T12:37:41Z",
@@ -283,8 +283,8 @@
     "data/summary/all_books_summary.csv": {
       "source": "summary",
       "status": "ok",
-      "rows": 4477,
-      "last_non_empty_update": "2027-01-01T12:37:41Z",
+      "rows": 4476,
+      "last_non_empty_update": "2027-01-01T14:08:04Z",
       "source_status": null,
       "source_checked_at": null,
       "source_last_success_at": null,
